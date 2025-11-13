@@ -1,5 +1,5 @@
 #!/usr/bin/env node
- 
+/* eslint-disable */
 "use strict";
 
 function $$SETUP_STATE(hydrateRuntimeState, basePath) {
@@ -32,6 +32,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/node", "npm:24.10.1"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
+            ["@types/react-router-dom", "npm:5.3.3"],\
             ["@vitejs/plugin-react", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:5.1.1"],\
             ["eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.39.1"],\
             ["eslint-plugin-react-hooks", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.0.1"],\
@@ -39,6 +40,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["globals", "npm:16.5.0"],\
             ["react", "npm:19.2.0"],\
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
+            ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
             ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"]\
@@ -1109,6 +1111,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@types/history", [\
+        ["npm:4.7.11", {\
+          "packageLocation": "./.yarn/cache/@types-history-npm-4.7.11-fe05d7b2e1-c92e2ba407.zip/node_modules/@types/history/",\
+          "packageDependencies": [\
+            ["@types/history", "npm:4.7.11"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["@types/json-schema", [\
         ["npm:7.0.15", {\
           "packageLocation": "./.yarn/cache/@types-json-schema-npm-7.0.15-fd16381786-97ed0cb44d.zip/node_modules/@types/json-schema/",\
@@ -1154,6 +1165,29 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],\
           "packagePeers": [\
             "@types/react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@types/react-router", [\
+        ["npm:5.1.20", {\
+          "packageLocation": "./.yarn/cache/@types-react-router-npm-5.1.20-620ccce99a-1287641434.zip/node_modules/@types/react-router/",\
+          "packageDependencies": [\
+            ["@types/react-router", "npm:5.1.20"],\
+            ["@types/history", "npm:4.7.11"],\
+            ["@types/react", "npm:19.2.4"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@types/react-router-dom", [\
+        ["npm:5.3.3", {\
+          "packageLocation": "./.yarn/cache/@types-react-router-dom-npm-5.3.3-9f687b5b3a-28c4ea4890.zip/node_modules/@types/react-router-dom/",\
+          "packageDependencies": [\
+            ["@types/react-router-dom", "npm:5.3.3"],\
+            ["@types/history", "npm:4.7.11"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["@types/react-router", "npm:5.1.20"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1683,6 +1717,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/convert-source-map-npm-2.0.0-7ab664dc4e-63ae9933be.zip/node_modules/convert-source-map/",\
           "packageDependencies": [\
             ["convert-source-map", "npm:2.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["cookie", [\
+        ["npm:1.0.2", {\
+          "packageLocation": "./.yarn/cache/cookie-npm-1.0.2-7a4273d897-2c5a621414.zip/node_modules/cookie/",\
+          "packageDependencies": [\
+            ["cookie", "npm:1.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2804,6 +2847,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/node", "npm:24.10.1"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
+            ["@types/react-router-dom", "npm:5.3.3"],\
             ["@vitejs/plugin-react", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:5.1.1"],\
             ["eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.39.1"],\
             ["eslint-plugin-react-hooks", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.0.1"],\
@@ -2811,6 +2855,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["globals", "npm:16.5.0"],\
             ["react", "npm:19.2.0"],\
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
+            ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
             ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"]\
@@ -3042,6 +3087,61 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["react-router", [\
+        ["npm:7.9.6", {\
+          "packageLocation": "./.yarn/cache/react-router-npm-7.9.6-cdfd6da1d3-0bc04272bb.zip/node_modules/react-router/",\
+          "packageDependencies": [\
+            ["react-router", "npm:7.9.6"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:6c3e35b992895fb69fc221d0608f36d9ca79bd31be42a3ccc15bad1d3be310a7f8c886ee123a1a3fa1246b53e8701b04d5a1e9de7c9fa2cfb8116be905943035#npm:7.9.6", {\
+          "packageLocation": "./.yarn/__virtual__/react-router-virtual-916187cdc2/0/cache/react-router-npm-7.9.6-cdfd6da1d3-0bc04272bb.zip/node_modules/react-router/",\
+          "packageDependencies": [\
+            ["react-router", "virtual:6c3e35b992895fb69fc221d0608f36d9ca79bd31be42a3ccc15bad1d3be310a7f8c886ee123a1a3fa1246b53e8701b04d5a1e9de7c9fa2cfb8116be905943035#npm:7.9.6"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
+            ["cookie", "npm:1.0.2"],\
+            ["react", "npm:19.2.0"],\
+            ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
+            ["set-cookie-parser", "npm:2.7.2"]\
+          ],\
+          "packagePeers": [\
+            "@types/react-dom",\
+            "@types/react",\
+            "react-dom",\
+            "react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["react-router-dom", [\
+        ["npm:7.9.6", {\
+          "packageLocation": "./.yarn/cache/react-router-dom-npm-7.9.6-7287c79e31-59dff76133.zip/node_modules/react-router-dom/",\
+          "packageDependencies": [\
+            ["react-router-dom", "npm:7.9.6"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6", {\
+          "packageLocation": "./.yarn/__virtual__/react-router-dom-virtual-6c3e35b992/0/cache/react-router-dom-npm-7.9.6-7287c79e31-59dff76133.zip/node_modules/react-router-dom/",\
+          "packageDependencies": [\
+            ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
+            ["react", "npm:19.2.0"],\
+            ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
+            ["react-router", "virtual:6c3e35b992895fb69fc221d0608f36d9ca79bd31be42a3ccc15bad1d3be310a7f8c886ee123a1a3fa1246b53e8701b04d5a1e9de7c9fa2cfb8116be905943035#npm:7.9.6"]\
+          ],\
+          "packagePeers": [\
+            "@types/react-dom",\
+            "@types/react",\
+            "react-dom",\
+            "react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["resolve-from", [\
         ["npm:4.0.0", {\
           "packageLocation": "./.yarn/cache/resolve-from-npm-4.0.0-f758ec21bf-f4ba0b8494.zip/node_modules/resolve-from/",\
@@ -3142,6 +3242,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/semver-npm-7.7.3-9cf7b3b46c-f013a3ee46.zip/node_modules/semver/",\
           "packageDependencies": [\
             ["semver", "npm:7.7.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["set-cookie-parser", [\
+        ["npm:2.7.2", {\
+          "packageLocation": "./.yarn/cache/set-cookie-parser-npm-2.7.2-e1a4d1221b-9e1b09e718.zip/node_modules/set-cookie-parser/",\
+          "packageDependencies": [\
+            ["set-cookie-parser", "npm:2.7.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -13216,7 +13325,7 @@ function arg(
 		}
 
 		if (wholeArg.length > 1 && wholeArg[0] === '-') {
-			 
+			/* eslint-disable operator-linebreak */
 			const separatedArguments =
 				wholeArg[1] === '-' || wholeArg.length === 2
 					? [wholeArg]
@@ -13224,7 +13333,7 @@ function arg(
 							.slice(1)
 							.split('')
 							.map((a) => `-${a}`);
-			 
+			/* eslint-enable operator-linebreak */
 
 			for (let j = 0; j < separatedArguments.length; j++) {
 				const arg = separatedArguments[j];
@@ -13267,7 +13376,7 @@ function arg(
 							!(
 								argv[i + 1].match(/^-?\d*(\.(?=\d))?\d*$/) &&
 								(type === Number ||
-									 
+									// eslint-disable-next-line no-undef
 									(typeof BigInt !== 'undefined' && type === BigInt))
 							))
 					) {
