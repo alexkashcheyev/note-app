@@ -37,5 +37,10 @@ services:
     depends_on:
       - postgres
 
+  client:
+    build: note-client
+    ports:
+      - 3000:80
+
 volumes:
   postgres_data:
