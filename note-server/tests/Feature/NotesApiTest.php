@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Note;
+use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -10,11 +11,19 @@ class NotesApiTest extends TestCase
 {
     use RefreshDatabase;
 
+    private User $user;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->user = User::factory()->create();
+    }
+
     public function test_can_list_notes()
     {
         Note::factory()->create(['title' => 'Test Note', 'content' => 'Test content']);
 
-        $response = $this->getJson('/api/notes');
+        $response = $this->actingAs($this->user, 'sanctum')->getJson('/api/notes');
 
         $response->assertStatus(200)
                 ->assertJsonCount(1)
@@ -25,7 +34,7 @@ class NotesApiTest extends TestCase
     {
         $noteData = ['title' => 'New Note', 'content' => 'New content'];
 
-        $response = $this->postJson('/api/notes', $noteData);
+        $response = $this->actingAs($this->user, 'sanctum')->postJson('/api/notes', $noteData);
 
         $response->assertStatus(201)
                 ->assertJsonFragment($noteData);
@@ -36,7 +45,7 @@ class NotesApiTest extends TestCase
     {
         $note = Note::factory()->create(['title' => 'Show Note', 'content' => 'Show content']);
 
-        $response = $this->getJson("/api/notes/{$note->id}");
+        $response = $this->actingAs($this->user, 'sanctum')->getJson("/api/notes/{$note->id}");
 
         $response->assertStatus(200)
                 ->assertJsonFragment(['title' => 'Show Note']);
@@ -47,7 +56,7 @@ class NotesApiTest extends TestCase
         $note = Note::factory()->create();
         $updateData = ['title' => 'Updated Note', 'content' => 'Updated content'];
 
-        $response = $this->putJson("/api/notes/{$note->id}", $updateData);
+        $response = $this->actingAs($this->user, 'sanctum')->putJson("/api/notes/{$note->id}", $updateData);
 
         $response->assertStatus(200)
                 ->assertJsonFragment($updateData);
@@ -58,7 +67,7 @@ class NotesApiTest extends TestCase
     {
         $note = Note::factory()->create();
 
-        $response = $this->deleteJson("/api/notes/{$note->id}");
+        $response = $this->actingAs($this->user, 'sanctum')->deleteJson("/api/notes/{$note->id}");
 
         $response->assertStatus(200)
                 ->assertJsonFragment(['message' => 'Note deleted']);
@@ -67,7 +76,7 @@ class NotesApiTest extends TestCase
 
     public function test_validation_fails_for_missing_fields()
     {
-        $response = $this->postJson('/api/notes', []);
+        $response = $this->actingAs($this->user, 'sanctum')->postJson('/api/notes', []);
 
         $response->assertStatus(422)
                 ->assertJsonValidationErrors(['title', 'content']);
