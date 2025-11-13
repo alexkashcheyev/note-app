@@ -12,7 +12,8 @@ services:
       - DB_USERNAME=postgres
       - DB_PASSWORD=password
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
 
   postgres:
     image: postgres:15
@@ -20,10 +21,21 @@ services:
       - POSTGRES_DB=notes
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=password
-    ports:
-      - 5432:5432
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  test:
+    build: note-server
+    command: ./vendor/bin/phpunit
+    environment:
+      - APP_ENV=testing
+    depends_on:
+      - postgres
 
 volumes:
   postgres_data:
