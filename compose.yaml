@@ -29,7 +29,7 @@ services:
       timeout: 5s
       retries: 5
 
-  test:
+  php-test:
     build: note-server
     command: ./vendor/bin/phpunit
     environment:

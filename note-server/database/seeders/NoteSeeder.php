@@ -9,6 +9,10 @@ class NoteSeeder extends Seeder
 {
     public function run(): void
     {
+        if (Note::count() > 0) {
+            return;
+        }
+
         $notes = [
             ['title' => 'Meeting Notes', 'content' => 'Discussed project timeline and deliverables'],
             ['title' => 'Shopping List', 'content' => 'Milk, bread, eggs, coffee, bananas'],
