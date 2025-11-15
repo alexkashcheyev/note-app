@@ -21,7 +21,9 @@ describe('NoteCard', () => {
 
     expect(screen.getByText('Test Note')).toBeInTheDocument();
     expect(screen.getByText('This is a test note content')).toBeInTheDocument();
-    expect(screen.getByText('Created: 1/1/2024')).toBeInTheDocument();
+    expect(screen.getByText((content, element) => {
+      return element?.textContent === 'Created: 1/1/2024';
+    })).toBeInTheDocument();
   });
 
   it('calls onEdit when edit button is clicked', async () => {

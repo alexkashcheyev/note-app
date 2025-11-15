@@ -42,7 +42,15 @@ export const notesApi = createApi({
       }),
       invalidatesTags: ['Note'],
     }),
+    updateNote: builder.mutation<Note, { id: number; title: string; content: string }>({
+      query: ({ id, ...note }) => ({
+        url: `/${id}`,
+        method: 'PUT',
+        body: note,
+      }),
+      invalidatesTags: ['Note'],
+    }),
   }),
 });
 
-export const { useGetNotesQuery, useCreateNoteMutation, useDeleteNoteMutation } = notesApi;
+export const { useGetNotesQuery, useCreateNoteMutation, useDeleteNoteMutation, useUpdateNoteMutation } = notesApi;

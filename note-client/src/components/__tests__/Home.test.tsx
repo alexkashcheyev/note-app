@@ -152,4 +152,13 @@ describe('Home', () => {
     
     expect(mockDeleteNote).toHaveBeenCalledWith(1);
   });
+
+  it('navigates to edit page when edit button is clicked', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<Home />);
+    
+    await user.click(screen.getAllByRole('button', { name: 'Edit' })[0]);
+    
+    expect(mockNavigate).toHaveBeenCalledWith('/notes/edit/1');
+  });
 });

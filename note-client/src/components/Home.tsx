@@ -18,8 +18,7 @@ export default function Home() {
   const [noteToDelete, setNoteToDelete] = useState<number | null>(null);
 
   const handleEdit = (note: Note) => {
-    // TODO: Navigate to edit page
-    console.log('Edit note:', note);
+    navigate(`/notes/edit/${note.id}`);
   };
 
   const handleDelete = (id: number) => {

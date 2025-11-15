@@ -7,6 +7,7 @@ import Home from './components/Home';
 import LoginPage from './components/LoginPage';
 import RegisterPage from './components/RegisterPage';
 import CreateNotePage from './components/CreateNotePage';
+import EditNotePage from './components/EditNotePage';
 
 function App() {
   const { user, token } = useAppSelector(state => state.auth);
@@ -26,6 +27,7 @@ function App() {
         <Route path="/auth/login" element={<LoginPage />} />
         <Route path="/auth/register" element={<RegisterPage />} />
         <Route path="/notes/create" element={<CreateNotePage />} />
+        <Route path="/notes/edit/:id" element={<EditNotePage />} />
       </Routes>
     </BrowserRouter>
   );
