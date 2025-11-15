@@ -20,7 +20,10 @@ export default function Home() {
           <p>Error loading notes</p>
         ) : latestNotes.length > 0 ? (
           <div>
-            <h2>Your Latest Notes</h2>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+              <h2>Your Latest Notes</h2>
+              <button className={styles.addButton}>Add Note</button>
+            </div>
             {latestNotes.map((note) => (
               <div key={note.id} className={styles.noteCard}>
                 <h3>{note.title}</h3>
@@ -30,9 +33,10 @@ export default function Home() {
             ))}
           </div>
         ) : (
-          <div>
+          <div className={styles.emptyState}>
             <h2>No Notes Yet</h2>
             <p>You haven't created any notes yet. Start by creating your first note!</p>
+            <button className={styles.addButton}>Add Note</button>
           </div>
         )}
       </div>
