@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* eslint-disable */
+ 
 "use strict";
 
 function $$SETUP_STATE(hydrateRuntimeState, basePath) {
@@ -30,6 +30,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["@eslint/js", "npm:9.39.1"],\
             ["@reduxjs/toolkit", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:2.10.1"],\
+            ["@testing-library/dom", "npm:10.4.1"],\
+            ["@testing-library/jest-dom", "npm:6.9.1"],\
+            ["@testing-library/react", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:16.3.0"],\
+            ["@testing-library/user-event", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:14.6.1"],\
             ["@types/node", "npm:24.10.1"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
@@ -39,6 +43,8 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["eslint-plugin-react-hooks", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.0.1"],\
             ["eslint-plugin-react-refresh", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:0.4.24"],\
             ["globals", "npm:16.5.0"],\
+            ["happy-dom", "npm:20.0.10"],\
+            ["jsdom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:27.2.0"],\
             ["react", "npm:19.2.0"],\
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
             ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
@@ -47,9 +53,65 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["sass-embedded", "npm:1.93.3"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
-            ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"]\
+            ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"],\
+            ["vitest", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:4.0.9"]\
           ],\
           "linkType": "SOFT"\
+        }]\
+      ]],\
+      ["@acemir/cssom", [\
+        ["npm:0.9.23", {\
+          "packageLocation": "./.yarn/cache/@acemir-cssom-npm-0.9.23-11dcb3fbaa-0ddae10c35.zip/node_modules/@acemir/cssom/",\
+          "packageDependencies": [\
+            ["@acemir/cssom", "npm:0.9.23"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@adobe/css-tools", [\
+        ["npm:4.4.4", {\
+          "packageLocation": "./.yarn/cache/@adobe-css-tools-npm-4.4.4-a2900386bf-452b82cd9f.zip/node_modules/@adobe/css-tools/",\
+          "packageDependencies": [\
+            ["@adobe/css-tools", "npm:4.4.4"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@asamuzakjp/css-color", [\
+        ["npm:4.0.5", {\
+          "packageLocation": "./.yarn/cache/@asamuzakjp-css-color-npm-4.0.5-aced85c302-8e115bfb00.zip/node_modules/@asamuzakjp/css-color/",\
+          "packageDependencies": [\
+            ["@asamuzakjp/css-color", "npm:4.0.5"],\
+            ["@csstools/css-calc", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:2.1.4"],\
+            ["@csstools/css-color-parser", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.1.0"],\
+            ["@csstools/css-parser-algorithms", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.0.5"],\
+            ["@csstools/css-tokenizer", "npm:3.0.4"],\
+            ["lru-cache", "npm:11.2.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@asamuzakjp/dom-selector", [\
+        ["npm:6.7.4", {\
+          "packageLocation": "./.yarn/cache/@asamuzakjp-dom-selector-npm-6.7.4-2dca802342-117173ffdd.zip/node_modules/@asamuzakjp/dom-selector/",\
+          "packageDependencies": [\
+            ["@asamuzakjp/dom-selector", "npm:6.7.4"],\
+            ["@asamuzakjp/nwsapi", "npm:2.3.9"],\
+            ["bidi-js", "npm:1.0.3"],\
+            ["css-tree", "npm:3.1.0"],\
+            ["is-potential-custom-element-name", "npm:1.0.1"],\
+            ["lru-cache", "npm:11.2.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@asamuzakjp/nwsapi", [\
+        ["npm:2.3.9", {\
+          "packageLocation": "./.yarn/cache/@asamuzakjp-nwsapi-npm-2.3.9-9247524c07-5fe839eb5c.zip/node_modules/@asamuzakjp/nwsapi/",\
+          "packageDependencies": [\
+            ["@asamuzakjp/nwsapi", "npm:2.3.9"]\
+          ],\
+          "linkType": "HARD"\
         }]\
       ]],\
       ["@babel/code-frame", [\
@@ -273,6 +335,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@babel/runtime", [\
+        ["npm:7.28.4", {\
+          "packageLocation": "./.yarn/cache/@babel-runtime-npm-7.28.4-31bc1b0001-934b0a0460.zip/node_modules/@babel/runtime/",\
+          "packageDependencies": [\
+            ["@babel/runtime", "npm:7.28.4"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["@babel/template", [\
         ["npm:7.27.2", {\
           "packageLocation": "./.yarn/cache/@babel-template-npm-7.27.2-77e67eabbd-ff5628bc06.zip/node_modules/@babel/template/",\
@@ -317,6 +388,109 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@bufbuild-protobuf-npm-2.10.1-4c1214aa6c-e6f665787d.zip/node_modules/@bufbuild/protobuf/",\
           "packageDependencies": [\
             ["@bufbuild/protobuf", "npm:2.10.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@csstools/color-helpers", [\
+        ["npm:5.1.0", {\
+          "packageLocation": "./.yarn/cache/@csstools-color-helpers-npm-5.1.0-d44a2a6134-2b1cef0093.zip/node_modules/@csstools/color-helpers/",\
+          "packageDependencies": [\
+            ["@csstools/color-helpers", "npm:5.1.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@csstools/css-calc", [\
+        ["npm:2.1.4", {\
+          "packageLocation": "./.yarn/cache/@csstools-css-calc-npm-2.1.4-81c74a3511-b833d1a031.zip/node_modules/@csstools/css-calc/",\
+          "packageDependencies": [\
+            ["@csstools/css-calc", "npm:2.1.4"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:2.1.4", {\
+          "packageLocation": "./.yarn/__virtual__/@csstools-css-calc-virtual-e60454d1a3/0/cache/@csstools-css-calc-npm-2.1.4-81c74a3511-b833d1a031.zip/node_modules/@csstools/css-calc/",\
+          "packageDependencies": [\
+            ["@csstools/css-calc", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:2.1.4"],\
+            ["@csstools/css-parser-algorithms", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.0.5"],\
+            ["@csstools/css-tokenizer", "npm:3.0.4"],\
+            ["@types/csstools__css-parser-algorithms", null],\
+            ["@types/csstools__css-tokenizer", null]\
+          ],\
+          "packagePeers": [\
+            "@csstools/css-parser-algorithms",\
+            "@csstools/css-tokenizer",\
+            "@types/csstools__css-parser-algorithms",\
+            "@types/csstools__css-tokenizer"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@csstools/css-color-parser", [\
+        ["npm:3.1.0", {\
+          "packageLocation": "./.yarn/cache/@csstools-css-color-parser-npm-3.1.0-005f6b530f-615d825fc7.zip/node_modules/@csstools/css-color-parser/",\
+          "packageDependencies": [\
+            ["@csstools/css-color-parser", "npm:3.1.0"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.1.0", {\
+          "packageLocation": "./.yarn/__virtual__/@csstools-css-color-parser-virtual-99d7ac3c9f/0/cache/@csstools-css-color-parser-npm-3.1.0-005f6b530f-615d825fc7.zip/node_modules/@csstools/css-color-parser/",\
+          "packageDependencies": [\
+            ["@csstools/css-color-parser", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.1.0"],\
+            ["@csstools/color-helpers", "npm:5.1.0"],\
+            ["@csstools/css-calc", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:2.1.4"],\
+            ["@csstools/css-parser-algorithms", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.0.5"],\
+            ["@csstools/css-tokenizer", "npm:3.0.4"],\
+            ["@types/csstools__css-parser-algorithms", null],\
+            ["@types/csstools__css-tokenizer", null]\
+          ],\
+          "packagePeers": [\
+            "@csstools/css-parser-algorithms",\
+            "@csstools/css-tokenizer",\
+            "@types/csstools__css-parser-algorithms",\
+            "@types/csstools__css-tokenizer"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@csstools/css-parser-algorithms", [\
+        ["npm:3.0.5", {\
+          "packageLocation": "./.yarn/cache/@csstools-css-parser-algorithms-npm-3.0.5-a0aa2fe05e-8064713957.zip/node_modules/@csstools/css-parser-algorithms/",\
+          "packageDependencies": [\
+            ["@csstools/css-parser-algorithms", "npm:3.0.5"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.0.5", {\
+          "packageLocation": "./.yarn/__virtual__/@csstools-css-parser-algorithms-virtual-03adce3d24/0/cache/@csstools-css-parser-algorithms-npm-3.0.5-a0aa2fe05e-8064713957.zip/node_modules/@csstools/css-parser-algorithms/",\
+          "packageDependencies": [\
+            ["@csstools/css-parser-algorithms", "virtual:aced85c302315a666034872f822f6a72866f2ea19832d4501770fa3be59c4fd4843900302ce58a7558694b2ef820fc232b0604b6b6655925911ed420638744ad#npm:3.0.5"],\
+            ["@csstools/css-tokenizer", "npm:3.0.4"],\
+            ["@types/csstools__css-tokenizer", null]\
+          ],\
+          "packagePeers": [\
+            "@csstools/css-tokenizer",\
+            "@types/csstools__css-tokenizer"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@csstools/css-syntax-patches-for-csstree", [\
+        ["npm:1.0.16", {\
+          "packageLocation": "./.yarn/cache/@csstools-css-syntax-patches-for-csstree-npm-1.0.16-c5e4dd1b2b-f997c78b6f.zip/node_modules/@csstools/css-syntax-patches-for-csstree/",\
+          "packageDependencies": [\
+            ["@csstools/css-syntax-patches-for-csstree", "npm:1.0.16"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@csstools/css-tokenizer", [\
+        ["npm:3.0.4", {\
+          "packageLocation": "./.yarn/cache/@csstools-css-tokenizer-npm-3.0.4-342d48d326-adc6681d3a.zip/node_modules/@csstools/css-tokenizer/",\
+          "packageDependencies": [\
+            ["@csstools/css-tokenizer", "npm:3.0.4"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1264,6 +1438,100 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@testing-library/dom", [\
+        ["npm:10.4.1", {\
+          "packageLocation": "./.yarn/cache/@testing-library-dom-npm-10.4.1-928d6cd2a7-3887fe9559.zip/node_modules/@testing-library/dom/",\
+          "packageDependencies": [\
+            ["@testing-library/dom", "npm:10.4.1"],\
+            ["@babel/code-frame", "npm:7.27.1"],\
+            ["@babel/runtime", "npm:7.28.4"],\
+            ["@types/aria-query", "npm:5.0.4"],\
+            ["aria-query", "npm:5.3.0"],\
+            ["dom-accessibility-api", "npm:0.5.16"],\
+            ["lz-string", "npm:1.5.0"],\
+            ["picocolors", "npm:1.1.1"],\
+            ["pretty-format", "npm:27.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@testing-library/jest-dom", [\
+        ["npm:6.9.1", {\
+          "packageLocation": "./.yarn/cache/@testing-library-jest-dom-npm-6.9.1-125d97d1a5-5c77126a59.zip/node_modules/@testing-library/jest-dom/",\
+          "packageDependencies": [\
+            ["@testing-library/jest-dom", "npm:6.9.1"],\
+            ["@adobe/css-tools", "npm:4.4.4"],\
+            ["aria-query", "npm:5.3.2"],\
+            ["css.escape", "npm:1.5.1"],\
+            ["dom-accessibility-api", "npm:0.6.3"],\
+            ["picocolors", "npm:1.1.1"],\
+            ["redent", "npm:3.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@testing-library/react", [\
+        ["npm:16.3.0", {\
+          "packageLocation": "./.yarn/cache/@testing-library-react-npm-16.3.0-fcde6d23a2-85728ea8a1.zip/node_modules/@testing-library/react/",\
+          "packageDependencies": [\
+            ["@testing-library/react", "npm:16.3.0"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:16.3.0", {\
+          "packageLocation": "./.yarn/__virtual__/@testing-library-react-virtual-9b54372770/0/cache/@testing-library-react-npm-16.3.0-fcde6d23a2-85728ea8a1.zip/node_modules/@testing-library/react/",\
+          "packageDependencies": [\
+            ["@testing-library/react", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:16.3.0"],\
+            ["@babel/runtime", "npm:7.28.4"],\
+            ["@testing-library/dom", "npm:10.4.1"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
+            ["@types/testing-library__dom", null],\
+            ["react", "npm:19.2.0"],\
+            ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"]\
+          ],\
+          "packagePeers": [\
+            "@testing-library/dom",\
+            "@types/react-dom",\
+            "@types/react",\
+            "@types/testing-library__dom",\
+            "react-dom",\
+            "react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@testing-library/user-event", [\
+        ["npm:14.6.1", {\
+          "packageLocation": "./.yarn/cache/@testing-library-user-event-npm-14.6.1-5da7e1d4e2-4cb8a81fea.zip/node_modules/@testing-library/user-event/",\
+          "packageDependencies": [\
+            ["@testing-library/user-event", "npm:14.6.1"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:14.6.1", {\
+          "packageLocation": "./.yarn/__virtual__/@testing-library-user-event-virtual-0749a64153/0/cache/@testing-library-user-event-npm-14.6.1-5da7e1d4e2-4cb8a81fea.zip/node_modules/@testing-library/user-event/",\
+          "packageDependencies": [\
+            ["@testing-library/user-event", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:14.6.1"],\
+            ["@testing-library/dom", "npm:10.4.1"],\
+            ["@types/testing-library__dom", null]\
+          ],\
+          "packagePeers": [\
+            "@testing-library/dom",\
+            "@types/testing-library__dom"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@types/aria-query", [\
+        ["npm:5.0.4", {\
+          "packageLocation": "./.yarn/cache/@types-aria-query-npm-5.0.4-51d2b61619-ad8b87e4ad.zip/node_modules/@types/aria-query/",\
+          "packageDependencies": [\
+            ["@types/aria-query", "npm:5.0.4"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["@types/babel__core", [\
         ["npm:7.20.5", {\
           "packageLocation": "./.yarn/cache/@types-babel__core-npm-7.20.5-4d95f75eab-a3226f7930.zip/node_modules/@types/babel__core/",\
@@ -1309,6 +1577,26 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@types/chai", [\
+        ["npm:5.2.3", {\
+          "packageLocation": "./.yarn/cache/@types-chai-npm-5.2.3-5f61dbddda-eb4c2da9ec.zip/node_modules/@types/chai/",\
+          "packageDependencies": [\
+            ["@types/chai", "npm:5.2.3"],\
+            ["@types/deep-eql", "npm:4.0.2"],\
+            ["assertion-error", "npm:2.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@types/deep-eql", [\
+        ["npm:4.0.2", {\
+          "packageLocation": "./.yarn/cache/@types-deep-eql-npm-4.0.2-e6bc68cc92-249a27b0bb.zip/node_modules/@types/deep-eql/",\
+          "packageDependencies": [\
+            ["@types/deep-eql", "npm:4.0.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["@types/estree", [\
         ["npm:1.0.8", {\
           "packageLocation": "./.yarn/cache/@types-estree-npm-1.0.8-2195bac6d6-bd93e2e415.zip/node_modules/@types/estree/",\
@@ -1337,6 +1625,14 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["@types/node", [\
+        ["npm:20.19.25", {\
+          "packageLocation": "./.yarn/cache/@types-node-npm-20.19.25-db2be37769-f6d854995d.zip/node_modules/@types/node/",\
+          "packageDependencies": [\
+            ["@types/node", "npm:20.19.25"],\
+            ["undici-types", "npm:6.21.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
         ["npm:24.10.1", {\
           "packageLocation": "./.yarn/cache/@types-node-npm-24.10.1-d514f50dfd-c2f370ae7a.zip/node_modules/@types/node/",\
           "packageDependencies": [\
@@ -1404,6 +1700,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@types-use-sync-external-store-npm-0.0.6-9e5c635381-a95ce33066.zip/node_modules/@types/use-sync-external-store/",\
           "packageDependencies": [\
             ["@types/use-sync-external-store", "npm:0.0.6"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@types/whatwg-mimetype", [\
+        ["npm:3.0.2", {\
+          "packageLocation": "./.yarn/cache/@types-whatwg-mimetype-npm-3.0.2-cf2bd6921c-30e2599ae0.zip/node_modules/@types/whatwg-mimetype/",\
+          "packageDependencies": [\
+            ["@types/whatwg-mimetype", "npm:3.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1677,6 +1982,103 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@vitest/expect", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-expect-npm-4.0.9-0a7b303857-275ec6a0fc.zip/node_modules/@vitest/expect/",\
+          "packageDependencies": [\
+            ["@vitest/expect", "npm:4.0.9"],\
+            ["@standard-schema/spec", "npm:1.0.0"],\
+            ["@types/chai", "npm:5.2.3"],\
+            ["@vitest/spy", "npm:4.0.9"],\
+            ["@vitest/utils", "npm:4.0.9"],\
+            ["chai", "npm:6.2.1"],\
+            ["tinyrainbow", "npm:3.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@vitest/mocker", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-mocker-npm-4.0.9-20635ca683-e98537c889.zip/node_modules/@vitest/mocker/",\
+          "packageDependencies": [\
+            ["@vitest/mocker", "npm:4.0.9"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:4.0.9", {\
+          "packageLocation": "./.yarn/__virtual__/@vitest-mocker-virtual-1123892993/0/cache/@vitest-mocker-npm-4.0.9-20635ca683-e98537c889.zip/node_modules/@vitest/mocker/",\
+          "packageDependencies": [\
+            ["@vitest/mocker", "virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:4.0.9"],\
+            ["@types/msw", null],\
+            ["@types/vite", null],\
+            ["@vitest/spy", "npm:4.0.9"],\
+            ["estree-walker", "npm:3.0.3"],\
+            ["magic-string", "npm:0.30.21"],\
+            ["msw", null],\
+            ["vite", "virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:7.2.2"]\
+          ],\
+          "packagePeers": [\
+            "@types/msw",\
+            "@types/vite",\
+            "msw",\
+            "vite"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@vitest/pretty-format", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-pretty-format-npm-4.0.9-adf25dbfc0-cdb578582e.zip/node_modules/@vitest/pretty-format/",\
+          "packageDependencies": [\
+            ["@vitest/pretty-format", "npm:4.0.9"],\
+            ["tinyrainbow", "npm:3.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@vitest/runner", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-runner-npm-4.0.9-0c32ebf333-6c1886df50.zip/node_modules/@vitest/runner/",\
+          "packageDependencies": [\
+            ["@vitest/runner", "npm:4.0.9"],\
+            ["@vitest/utils", "npm:4.0.9"],\
+            ["pathe", "npm:2.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@vitest/snapshot", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-snapshot-npm-4.0.9-20b6c39c64-9bac725f20.zip/node_modules/@vitest/snapshot/",\
+          "packageDependencies": [\
+            ["@vitest/snapshot", "npm:4.0.9"],\
+            ["@vitest/pretty-format", "npm:4.0.9"],\
+            ["magic-string", "npm:0.30.21"],\
+            ["pathe", "npm:2.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@vitest/spy", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-spy-npm-4.0.9-87532db52d-d9a9cbb0d3.zip/node_modules/@vitest/spy/",\
+          "packageDependencies": [\
+            ["@vitest/spy", "npm:4.0.9"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@vitest/utils", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/@vitest-utils-npm-4.0.9-b2a88865f6-2b2563cbe0.zip/node_modules/@vitest/utils/",\
+          "packageDependencies": [\
+            ["@vitest/utils", "npm:4.0.9"],\
+            ["@vitest/pretty-format", "npm:4.0.9"],\
+            ["tinyrainbow", "npm:3.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["abbrev", [\
         ["npm:4.0.0", {\
           "packageLocation": "./.yarn/cache/abbrev-npm-4.0.0-7d848a1ef0-d0344b63d2.zip/node_modules/abbrev/",\
@@ -1764,6 +2166,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],\
           "linkType": "HARD"\
         }],\
+        ["npm:5.2.0", {\
+          "packageLocation": "./.yarn/cache/ansi-styles-npm-5.2.0-72fc7003e3-d7f4e97ce0.zip/node_modules/ansi-styles/",\
+          "packageDependencies": [\
+            ["ansi-styles", "npm:5.2.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
         ["npm:6.2.3", {\
           "packageLocation": "./.yarn/cache/ansi-styles-npm-6.2.3-6fc7ca2bf5-f1b0829cf0.zip/node_modules/ansi-styles/",\
           "packageDependencies": [\
@@ -1777,6 +2186,32 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/argparse-npm-2.0.1-faff7999e6-83644b5649.zip/node_modules/argparse/",\
           "packageDependencies": [\
             ["argparse", "npm:2.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["aria-query", [\
+        ["npm:5.3.0", {\
+          "packageLocation": "./.yarn/cache/aria-query-npm-5.3.0-76575ac83b-305bd73c76.zip/node_modules/aria-query/",\
+          "packageDependencies": [\
+            ["aria-query", "npm:5.3.0"],\
+            ["dequal", "npm:2.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:5.3.2", {\
+          "packageLocation": "./.yarn/cache/aria-query-npm-5.3.2-78632ac5c5-d971175c85.zip/node_modules/aria-query/",\
+          "packageDependencies": [\
+            ["aria-query", "npm:5.3.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["assertion-error", [\
+        ["npm:2.0.1", {\
+          "packageLocation": "./.yarn/cache/assertion-error-npm-2.0.1-8169d136f2-a0789dd882.zip/node_modules/assertion-error/",\
+          "packageDependencies": [\
+            ["assertion-error", "npm:2.0.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1795,6 +2230,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/baseline-browser-mapping-npm-2.8.28-9d8c2e2d8e-d9b54c55ed.zip/node_modules/baseline-browser-mapping/",\
           "packageDependencies": [\
             ["baseline-browser-mapping", "npm:2.8.28"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["bidi-js", [\
+        ["npm:1.0.3", {\
+          "packageLocation": "./.yarn/cache/bidi-js-npm-1.0.3-0035393a88-877c5dcfd6.zip/node_modules/bidi-js/",\
+          "packageDependencies": [\
+            ["bidi-js", "npm:1.0.3"],\
+            ["require-from-string", "npm:2.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1885,6 +2330,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/caniuse-lite-npm-1.0.30001754-112f366158-f5a956d820.zip/node_modules/caniuse-lite/",\
           "packageDependencies": [\
             ["caniuse-lite", "npm:1.0.30001754"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["chai", [\
+        ["npm:6.2.1", {\
+          "packageLocation": "./.yarn/cache/chai-npm-6.2.1-df1838f7a6-92afe77561.zip/node_modules/chai/",\
+          "packageDependencies": [\
+            ["chai", "npm:6.2.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1986,11 +2440,54 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["css-tree", [\
+        ["npm:3.1.0", {\
+          "packageLocation": "./.yarn/cache/css-tree-npm-3.1.0-19cd308584-6b8c713c22.zip/node_modules/css-tree/",\
+          "packageDependencies": [\
+            ["css-tree", "npm:3.1.0"],\
+            ["mdn-data", "npm:2.12.2"],\
+            ["source-map-js", "npm:1.2.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["css.escape", [\
+        ["npm:1.5.1", {\
+          "packageLocation": "./.yarn/cache/css.escape-npm-1.5.1-b24d2ba77a-f6d38088d8.zip/node_modules/css.escape/",\
+          "packageDependencies": [\
+            ["css.escape", "npm:1.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["cssstyle", [\
+        ["npm:5.3.3", {\
+          "packageLocation": "./.yarn/cache/cssstyle-npm-5.3.3-f866213889-0a9a25a9f1.zip/node_modules/cssstyle/",\
+          "packageDependencies": [\
+            ["cssstyle", "npm:5.3.3"],\
+            ["@asamuzakjp/css-color", "npm:4.0.5"],\
+            ["@csstools/css-syntax-patches-for-csstree", "npm:1.0.16"],\
+            ["css-tree", "npm:3.1.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["csstype", [\
         ["npm:3.1.3", {\
           "packageLocation": "./.yarn/cache/csstype-npm-3.1.3-e9a1c85013-8db785cc92.zip/node_modules/csstype/",\
           "packageDependencies": [\
             ["csstype", "npm:3.1.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["data-urls", [\
+        ["npm:6.0.0", {\
+          "packageLocation": "./.yarn/cache/data-urls-npm-6.0.0-f0731a6320-a47f0dde18.zip/node_modules/data-urls/",\
+          "packageDependencies": [\
+            ["data-urls", "npm:6.0.0"],\
+            ["whatwg-mimetype", "npm:4.0.0"],\
+            ["whatwg-url", "npm:15.1.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2018,6 +2515,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["decimal.js", [\
+        ["npm:10.6.0", {\
+          "packageLocation": "./.yarn/cache/decimal.js-npm-10.6.0-a72c1b8a2f-9302b990cd.zip/node_modules/decimal.js/",\
+          "packageDependencies": [\
+            ["decimal.js", "npm:10.6.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["deep-is", [\
         ["npm:0.1.4", {\
           "packageLocation": "./.yarn/cache/deep-is-npm-0.1.4-88938b5a67-edb65dd0d7.zip/node_modules/deep-is/",\
@@ -2027,11 +2533,36 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["dequal", [\
+        ["npm:2.0.3", {\
+          "packageLocation": "./.yarn/cache/dequal-npm-2.0.3-53a630c60e-8679b850e1.zip/node_modules/dequal/",\
+          "packageDependencies": [\
+            ["dequal", "npm:2.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["detect-libc", [\
         ["npm:1.0.3", {\
           "packageLocation": "./.yarn/cache/detect-libc-npm-1.0.3-c30ac344d4-daaaed925f.zip/node_modules/detect-libc/",\
           "packageDependencies": [\
             ["detect-libc", "npm:1.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["dom-accessibility-api", [\
+        ["npm:0.5.16", {\
+          "packageLocation": "./.yarn/cache/dom-accessibility-api-npm-0.5.16-d3e2310666-005eb283ca.zip/node_modules/dom-accessibility-api/",\
+          "packageDependencies": [\
+            ["dom-accessibility-api", "npm:0.5.16"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:0.6.3", {\
+          "packageLocation": "./.yarn/cache/dom-accessibility-api-npm-0.6.3-0345e4dede-c325b5144b.zip/node_modules/dom-accessibility-api/",\
+          "packageDependencies": [\
+            ["dom-accessibility-api", "npm:0.6.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2080,6 +2611,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["entities", [\
+        ["npm:6.0.1", {\
+          "packageLocation": "./.yarn/cache/entities-npm-6.0.1-84692dab43-937b952e81.zip/node_modules/entities/",\
+          "packageDependencies": [\
+            ["entities", "npm:6.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["env-paths", [\
         ["npm:2.2.1", {\
           "packageLocation": "./.yarn/cache/env-paths-npm-2.2.1-7c7577428c-65b5df55a8.zip/node_modules/env-paths/",\
@@ -2094,6 +2634,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/err-code-npm-2.0.3-082e0ff9a7-8b7b1be20d.zip/node_modules/err-code/",\
           "packageDependencies": [\
             ["err-code", "npm:2.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["es-module-lexer", [\
+        ["npm:1.7.0", {\
+          "packageLocation": "./.yarn/cache/es-module-lexer-npm-1.7.0-456b47a08a-7858bb76ae.zip/node_modules/es-module-lexer/",\
+          "packageDependencies": [\
+            ["es-module-lexer", "npm:1.7.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2324,11 +2873,30 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["estree-walker", [\
+        ["npm:3.0.3", {\
+          "packageLocation": "./.yarn/cache/estree-walker-npm-3.0.3-0372979673-a65728d572.zip/node_modules/estree-walker/",\
+          "packageDependencies": [\
+            ["estree-walker", "npm:3.0.3"],\
+            ["@types/estree", "npm:1.0.8"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["esutils", [\
         ["npm:2.0.3", {\
           "packageLocation": "./.yarn/cache/esutils-npm-2.0.3-f865beafd5-22b5b08f74.zip/node_modules/esutils/",\
           "packageDependencies": [\
             ["esutils", "npm:2.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["expect-type", [\
+        ["npm:1.2.2", {\
+          "packageLocation": "./.yarn/cache/expect-type-npm-1.2.2-82ca303a3e-dc347e853b.zip/node_modules/expect-type/",\
+          "packageDependencies": [\
+            ["expect-type", "npm:1.2.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2573,6 +3141,18 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["happy-dom", [\
+        ["npm:20.0.10", {\
+          "packageLocation": "./.yarn/cache/happy-dom-npm-20.0.10-240278b8df-5403dafcc0.zip/node_modules/happy-dom/",\
+          "packageDependencies": [\
+            ["happy-dom", "npm:20.0.10"],\
+            ["@types/node", "npm:20.19.25"],\
+            ["@types/whatwg-mimetype", "npm:3.0.2"],\
+            ["whatwg-mimetype", "npm:3.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["has-flag", [\
         ["npm:4.0.0", {\
           "packageLocation": "./.yarn/cache/has-flag-npm-4.0.0-32af9f0536-261a135703.zip/node_modules/has-flag/",\
@@ -2597,6 +3177,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["hermes-parser", "npm:0.25.1"],\
             ["hermes-estree", "npm:0.25.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["html-encoding-sniffer", [\
+        ["npm:4.0.0", {\
+          "packageLocation": "./.yarn/cache/html-encoding-sniffer-npm-4.0.0-5f6627070d-3339b71dab.zip/node_modules/html-encoding-sniffer/",\
+          "packageDependencies": [\
+            ["html-encoding-sniffer", "npm:4.0.0"],\
+            ["whatwg-encoding", "npm:3.1.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2696,6 +3286,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["indent-string", [\
+        ["npm:4.0.0", {\
+          "packageLocation": "./.yarn/cache/indent-string-npm-4.0.0-7b717435b2-824cfb9929.zip/node_modules/indent-string/",\
+          "packageDependencies": [\
+            ["indent-string", "npm:4.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["ip-address", [\
         ["npm:10.1.0", {\
           "packageLocation": "./.yarn/cache/ip-address-npm-10.1.0-d5d5693401-76b1abcdf5.zip/node_modules/ip-address/",\
@@ -2742,6 +3341,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["is-potential-custom-element-name", [\
+        ["npm:1.0.1", {\
+          "packageLocation": "./.yarn/cache/is-potential-custom-element-name-npm-1.0.1-f352f606f8-ced7bbbb64.zip/node_modules/is-potential-custom-element-name/",\
+          "packageDependencies": [\
+            ["is-potential-custom-element-name", "npm:1.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["isexe", [\
         ["npm:2.0.0", {\
           "packageLocation": "./.yarn/cache/isexe-npm-2.0.0-b58870bd2e-26bf6c5480.zip/node_modules/isexe/",\
@@ -2783,6 +3391,48 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["js-yaml", "npm:4.1.1"],\
             ["argparse", "npm:2.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["jsdom", [\
+        ["npm:27.2.0", {\
+          "packageLocation": "./.yarn/cache/jsdom-npm-27.2.0-4f7e40046b-af2a3fee36.zip/node_modules/jsdom/",\
+          "packageDependencies": [\
+            ["jsdom", "npm:27.2.0"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:27.2.0", {\
+          "packageLocation": "./.yarn/__virtual__/jsdom-virtual-9b192c7344/0/cache/jsdom-npm-27.2.0-4f7e40046b-af2a3fee36.zip/node_modules/jsdom/",\
+          "packageDependencies": [\
+            ["jsdom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:27.2.0"],\
+            ["@acemir/cssom", "npm:0.9.23"],\
+            ["@asamuzakjp/dom-selector", "npm:6.7.4"],\
+            ["@types/canvas", null],\
+            ["canvas", null],\
+            ["cssstyle", "npm:5.3.3"],\
+            ["data-urls", "npm:6.0.0"],\
+            ["decimal.js", "npm:10.6.0"],\
+            ["html-encoding-sniffer", "npm:4.0.0"],\
+            ["http-proxy-agent", "npm:7.0.2"],\
+            ["https-proxy-agent", "npm:7.0.6"],\
+            ["is-potential-custom-element-name", "npm:1.0.1"],\
+            ["parse5", "npm:8.0.0"],\
+            ["saxes", "npm:6.0.0"],\
+            ["symbol-tree", "npm:3.2.4"],\
+            ["tough-cookie", "npm:6.0.0"],\
+            ["w3c-xmlserializer", "npm:5.0.0"],\
+            ["webidl-conversions", "npm:8.0.0"],\
+            ["whatwg-encoding", "npm:3.1.1"],\
+            ["whatwg-mimetype", "npm:4.0.0"],\
+            ["whatwg-url", "npm:15.1.0"],\
+            ["ws", "virtual:9b192c7344a6078893949e6f93b4dd87538ee56059630c4cb6f811583be80853decd1ebd48eb22b807f835a0194615c7298c6636d6a7ec19f1bb6bc93f664656#npm:8.18.3"],\
+            ["xml-name-validator", "npm:5.0.0"]\
+          ],\
+          "packagePeers": [\
+            "@types/canvas",\
+            "canvas"\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2889,6 +3539,25 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["lz-string", [\
+        ["npm:1.5.0", {\
+          "packageLocation": "./.yarn/cache/lz-string-npm-1.5.0-3860794e30-1ee98b4580.zip/node_modules/lz-string/",\
+          "packageDependencies": [\
+            ["lz-string", "npm:1.5.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["magic-string", [\
+        ["npm:0.30.21", {\
+          "packageLocation": "./.yarn/cache/magic-string-npm-0.30.21-9a226cb21e-4ff76a4e8d.zip/node_modules/magic-string/",\
+          "packageDependencies": [\
+            ["magic-string", "npm:0.30.21"],\
+            ["@jridgewell/sourcemap-codec", "npm:1.5.5"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["make-fetch-happen", [\
         ["npm:15.0.2", {\
           "packageLocation": "./.yarn/cache/make-fetch-happen-npm-15.0.2-53d5a83906-27413f3d69.zip/node_modules/make-fetch-happen/",\
@@ -2909,6 +3578,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["mdn-data", [\
+        ["npm:2.12.2", {\
+          "packageLocation": "./.yarn/cache/mdn-data-npm-2.12.2-d75edd5e16-77f38c1802.zip/node_modules/mdn-data/",\
+          "packageDependencies": [\
+            ["mdn-data", "npm:2.12.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["merge2", [\
         ["npm:1.4.1", {\
           "packageLocation": "./.yarn/cache/merge2-npm-1.4.1-a2507bd06c-7268db63ed.zip/node_modules/merge2/",\
@@ -2925,6 +3603,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["micromatch", "npm:4.0.8"],\
             ["braces", "npm:3.0.3"],\
             ["picomatch", "npm:2.3.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["min-indent", [\
+        ["npm:1.0.1", {\
+          "packageLocation": "./.yarn/cache/min-indent-npm-1.0.1-77031f50e1-bfc6dd03c5.zip/node_modules/min-indent/",\
+          "packageDependencies": [\
+            ["min-indent", "npm:1.0.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3126,6 +3813,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["note-client", "workspace:."],\
             ["@eslint/js", "npm:9.39.1"],\
             ["@reduxjs/toolkit", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:2.10.1"],\
+            ["@testing-library/dom", "npm:10.4.1"],\
+            ["@testing-library/jest-dom", "npm:6.9.1"],\
+            ["@testing-library/react", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:16.3.0"],\
+            ["@testing-library/user-event", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:14.6.1"],\
             ["@types/node", "npm:24.10.1"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
@@ -3135,6 +3826,8 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["eslint-plugin-react-hooks", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.0.1"],\
             ["eslint-plugin-react-refresh", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:0.4.24"],\
             ["globals", "npm:16.5.0"],\
+            ["happy-dom", "npm:20.0.10"],\
+            ["jsdom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:27.2.0"],\
             ["react", "npm:19.2.0"],\
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
             ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
@@ -3143,7 +3836,8 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["sass-embedded", "npm:1.93.3"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
-            ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"]\
+            ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"],\
+            ["vitest", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:4.0.9"]\
           ],\
           "linkType": "SOFT"\
         }]\
@@ -3211,6 +3905,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["parse5", [\
+        ["npm:8.0.0", {\
+          "packageLocation": "./.yarn/cache/parse5-npm-8.0.0-c813f23978-6f5844c712.zip/node_modules/parse5/",\
+          "packageDependencies": [\
+            ["parse5", "npm:8.0.0"],\
+            ["entities", "npm:6.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["path-exists", [\
         ["npm:4.0.0", {\
           "packageLocation": "./.yarn/cache/path-exists-npm-4.0.0-e9e4f63eb0-505807199d.zip/node_modules/path-exists/",\
@@ -3236,6 +3940,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["path-scurry", "npm:2.0.1"],\
             ["lru-cache", "npm:11.2.2"],\
             ["minipass", "npm:7.1.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["pathe", [\
+        ["npm:2.0.3", {\
+          "packageLocation": "./.yarn/cache/pathe-npm-2.0.3-0924246ee0-0602bdd4ac.zip/node_modules/pathe/",\
+          "packageDependencies": [\
+            ["pathe", "npm:2.0.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3282,6 +3995,18 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/prelude-ls-npm-1.2.1-3e4d272a55-cd192ec0d0.zip/node_modules/prelude-ls/",\
           "packageDependencies": [\
             ["prelude-ls", "npm:1.2.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["pretty-format", [\
+        ["npm:27.5.1", {\
+          "packageLocation": "./.yarn/cache/pretty-format-npm-27.5.1-cd7d49696f-cf610cffcb.zip/node_modules/pretty-format/",\
+          "packageDependencies": [\
+            ["pretty-format", "npm:27.5.1"],\
+            ["ansi-regex", "npm:5.0.1"],\
+            ["ansi-styles", "npm:5.2.0"],\
+            ["react-is", "npm:17.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3359,6 +4084,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packagePeers": [\
             "@types/react",\
             "react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["react-is", [\
+        ["npm:17.0.2", {\
+          "packageLocation": "./.yarn/cache/react-is-npm-17.0.2-091bbb8db6-9d6d111d89.zip/node_modules/react-is/",\
+          "packageDependencies": [\
+            ["react-is", "npm:17.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3464,6 +4198,17 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["redent", [\
+        ["npm:3.0.0", {\
+          "packageLocation": "./.yarn/cache/redent-npm-3.0.0-31892f4906-fa1ef20404.zip/node_modules/redent/",\
+          "packageDependencies": [\
+            ["redent", "npm:3.0.0"],\
+            ["indent-string", "npm:4.0.0"],\
+            ["strip-indent", "npm:3.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["redux", [\
         ["npm:5.0.1", {\
           "packageLocation": "./.yarn/cache/redux-npm-5.0.1-f8e6b1cb23-e74affa900.zip/node_modules/redux/",\
@@ -3491,6 +4236,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packagePeers": [\
             "@types/redux",\
             "redux"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["require-from-string", [\
+        ["npm:2.0.2", {\
+          "packageLocation": "./.yarn/cache/require-from-string-npm-2.0.2-8557e0db12-a03ef68954.zip/node_modules/require-from-string/",\
+          "packageDependencies": [\
+            ["require-from-string", "npm:2.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3816,6 +4570,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["saxes", [\
+        ["npm:6.0.0", {\
+          "packageLocation": "./.yarn/cache/saxes-npm-6.0.0-31558949f5-d3fa3e2aaf.zip/node_modules/saxes/",\
+          "packageDependencies": [\
+            ["saxes", "npm:6.0.0"],\
+            ["xmlchars", "npm:2.2.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["scheduler", [\
         ["npm:0.27.0", {\
           "packageLocation": "./.yarn/cache/scheduler-npm-0.27.0-772f0dd512-92644ead0a.zip/node_modules/scheduler/",\
@@ -3865,6 +4629,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/shebang-regex-npm-3.0.0-899a0cd65e-1a2bcae50d.zip/node_modules/shebang-regex/",\
           "packageDependencies": [\
             ["shebang-regex", "npm:3.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["siginfo", [\
+        ["npm:2.0.0", {\
+          "packageLocation": "./.yarn/cache/siginfo-npm-2.0.0-9bbac931f8-8aa5a98640.zip/node_modules/siginfo/",\
+          "packageDependencies": [\
+            ["siginfo", "npm:2.0.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3929,6 +4702,24 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["stackback", [\
+        ["npm:0.0.2", {\
+          "packageLocation": "./.yarn/cache/stackback-npm-0.0.2-73273dc92e-2d4dc4e64e.zip/node_modules/stackback/",\
+          "packageDependencies": [\
+            ["stackback", "npm:0.0.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["std-env", [\
+        ["npm:3.10.0", {\
+          "packageLocation": "./.yarn/cache/std-env-npm-3.10.0-30d3e2646f-51d641b36b.zip/node_modules/std-env/",\
+          "packageDependencies": [\
+            ["std-env", "npm:3.10.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["string-width", [\
         ["npm:4.2.3", {\
           "packageLocation": "./.yarn/cache/string-width-npm-4.2.3-2c27177bae-e52c10dc3f.zip/node_modules/string-width/",\
@@ -3969,6 +4760,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["strip-indent", [\
+        ["npm:3.0.0", {\
+          "packageLocation": "./.yarn/cache/strip-indent-npm-3.0.0-519e75a28d-18f045d57d.zip/node_modules/strip-indent/",\
+          "packageDependencies": [\
+            ["strip-indent", "npm:3.0.0"],\
+            ["min-indent", "npm:1.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["strip-json-comments", [\
         ["npm:3.1.1", {\
           "packageLocation": "./.yarn/cache/strip-json-comments-npm-3.1.1-dcb2324823-492f73e272.zip/node_modules/strip-json-comments/",\
@@ -3992,6 +4793,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["supports-color", "npm:8.1.1"],\
             ["has-flag", "npm:4.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["symbol-tree", [\
+        ["npm:3.2.4", {\
+          "packageLocation": "./.yarn/cache/symbol-tree-npm-3.2.4-fe70cdb75b-6e8fc7e148.zip/node_modules/symbol-tree/",\
+          "packageDependencies": [\
+            ["symbol-tree", "npm:3.2.4"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -4029,6 +4839,24 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["tinybench", [\
+        ["npm:2.9.0", {\
+          "packageLocation": "./.yarn/cache/tinybench-npm-2.9.0-2861a048db-1ab00d7dfe.zip/node_modules/tinybench/",\
+          "packageDependencies": [\
+            ["tinybench", "npm:2.9.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["tinyexec", [\
+        ["npm:0.3.2", {\
+          "packageLocation": "./.yarn/cache/tinyexec-npm-0.3.2-381b1e349c-bd49192302.zip/node_modules/tinyexec/",\
+          "packageDependencies": [\
+            ["tinyexec", "npm:0.3.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["tinyglobby", [\
         ["npm:0.2.15", {\
           "packageLocation": "./.yarn/cache/tinyglobby-npm-0.2.15-0e783aadbd-0e33b8babf.zip/node_modules/tinyglobby/",\
@@ -4040,12 +4868,60 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["tinyrainbow", [\
+        ["npm:3.0.3", {\
+          "packageLocation": "./.yarn/cache/tinyrainbow-npm-3.0.3-06ed35d14d-e1de26bd59.zip/node_modules/tinyrainbow/",\
+          "packageDependencies": [\
+            ["tinyrainbow", "npm:3.0.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["tldts", [\
+        ["npm:7.0.17", {\
+          "packageLocation": "./.yarn/cache/tldts-npm-7.0.17-50ba81ac63-57689a9d0b.zip/node_modules/tldts/",\
+          "packageDependencies": [\
+            ["tldts", "npm:7.0.17"],\
+            ["tldts-core", "npm:7.0.17"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["tldts-core", [\
+        ["npm:7.0.17", {\
+          "packageLocation": "./.yarn/cache/tldts-core-npm-7.0.17-747294912b-8b95ad5968.zip/node_modules/tldts-core/",\
+          "packageDependencies": [\
+            ["tldts-core", "npm:7.0.17"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["to-regex-range", [\
         ["npm:5.0.1", {\
           "packageLocation": "./.yarn/cache/to-regex-range-npm-5.0.1-f1e8263b00-f76fa01b3d.zip/node_modules/to-regex-range/",\
           "packageDependencies": [\
             ["to-regex-range", "npm:5.0.1"],\
             ["is-number", "npm:7.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["tough-cookie", [\
+        ["npm:6.0.0", {\
+          "packageLocation": "./.yarn/cache/tough-cookie-npm-6.0.0-c7d0e8e15a-66d32ee40e.zip/node_modules/tough-cookie/",\
+          "packageDependencies": [\
+            ["tough-cookie", "npm:6.0.0"],\
+            ["tldts", "npm:7.0.17"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["tr46", [\
+        ["npm:6.0.0", {\
+          "packageLocation": "./.yarn/cache/tr46-npm-6.0.0-86cfd34257-e7e95d847a.zip/node_modules/tr46/",\
+          "packageDependencies": [\
+            ["tr46", "npm:6.0.0"],\
+            ["punycode", "npm:2.3.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -4131,6 +5007,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["undici-types", [\
+        ["npm:6.21.0", {\
+          "packageLocation": "./.yarn/cache/undici-types-npm-6.21.0-eb2b0ed56a-46331c7d60.zip/node_modules/undici-types/",\
+          "packageDependencies": [\
+            ["undici-types", "npm:6.21.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
         ["npm:7.16.0", {\
           "packageLocation": "./.yarn/cache/undici-types-npm-7.16.0-0e23b08124-1ef68fc6c5.zip/node_modules/undici-types/",\
           "packageDependencies": [\
@@ -4289,6 +5172,190 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             "yaml"\
           ],\
           "linkType": "HARD"\
+        }],\
+        ["virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:7.2.2", {\
+          "packageLocation": "./.yarn/__virtual__/vite-virtual-32c1f4cc28/0/cache/vite-npm-7.2.2-7a1f855c04-cd7ebf15e0.zip/node_modules/vite/",\
+          "packageDependencies": [\
+            ["vite", "virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:7.2.2"],\
+            ["@types/jiti", null],\
+            ["@types/less", null],\
+            ["@types/lightningcss", null],\
+            ["@types/node", "npm:24.10.1"],\
+            ["@types/sass", null],\
+            ["@types/sass-embedded", null],\
+            ["@types/stylus", null],\
+            ["@types/sugarss", null],\
+            ["@types/terser", null],\
+            ["@types/tsx", null],\
+            ["@types/yaml", null],\
+            ["esbuild", "npm:0.25.12"],\
+            ["fdir", "virtual:0e783aadbd2b4b8e6f6056033c0b290501892d23bc7c5dad5477e00e48ad8bd3e4434c3962a52dd75a58e06dbb7218094a494bac954ef2f7f6fdb65d9717e5f4#npm:6.5.0"],\
+            ["fsevents", "patch:fsevents@npm%3A2.3.3#~builtin<compat/fsevents>::version=2.3.3&hash=df0bf1"],\
+            ["jiti", null],\
+            ["less", null],\
+            ["lightningcss", null],\
+            ["picomatch", "npm:4.0.3"],\
+            ["postcss", "npm:8.5.6"],\
+            ["rollup", "npm:4.53.2"],\
+            ["sass", null],\
+            ["sass-embedded", null],\
+            ["stylus", null],\
+            ["sugarss", null],\
+            ["terser", null],\
+            ["tinyglobby", "npm:0.2.15"],\
+            ["tsx", null],\
+            ["yaml", null]\
+          ],\
+          "packagePeers": [\
+            "@types/jiti",\
+            "@types/less",\
+            "@types/lightningcss",\
+            "@types/node",\
+            "@types/sass-embedded",\
+            "@types/sass",\
+            "@types/stylus",\
+            "@types/sugarss",\
+            "@types/terser",\
+            "@types/tsx",\
+            "@types/yaml",\
+            "jiti",\
+            "less",\
+            "lightningcss",\
+            "sass-embedded",\
+            "sass",\
+            "stylus",\
+            "sugarss",\
+            "terser",\
+            "tsx",\
+            "yaml"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["vitest", [\
+        ["npm:4.0.9", {\
+          "packageLocation": "./.yarn/cache/vitest-npm-4.0.9-2fdb2ef90f-3519d48c5f.zip/node_modules/vitest/",\
+          "packageDependencies": [\
+            ["vitest", "npm:4.0.9"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:4.0.9", {\
+          "packageLocation": "./.yarn/__virtual__/vitest-virtual-8c796e273f/0/cache/vitest-npm-4.0.9-2fdb2ef90f-3519d48c5f.zip/node_modules/vitest/",\
+          "packageDependencies": [\
+            ["vitest", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:4.0.9"],\
+            ["@edge-runtime/vm", null],\
+            ["@types/debug", null],\
+            ["@types/edge-runtime__vm", null],\
+            ["@types/happy-dom", null],\
+            ["@types/jsdom", null],\
+            ["@types/node", "npm:24.10.1"],\
+            ["@types/vitest__browser-playwright", null],\
+            ["@types/vitest__browser-preview", null],\
+            ["@types/vitest__browser-webdriverio", null],\
+            ["@types/vitest__ui", null],\
+            ["@vitest/browser-playwright", null],\
+            ["@vitest/browser-preview", null],\
+            ["@vitest/browser-webdriverio", null],\
+            ["@vitest/expect", "npm:4.0.9"],\
+            ["@vitest/mocker", "virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:4.0.9"],\
+            ["@vitest/pretty-format", "npm:4.0.9"],\
+            ["@vitest/runner", "npm:4.0.9"],\
+            ["@vitest/snapshot", "npm:4.0.9"],\
+            ["@vitest/spy", "npm:4.0.9"],\
+            ["@vitest/ui", null],\
+            ["@vitest/utils", "npm:4.0.9"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
+            ["es-module-lexer", "npm:1.7.0"],\
+            ["expect-type", "npm:1.2.2"],\
+            ["happy-dom", "npm:20.0.10"],\
+            ["jsdom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:27.2.0"],\
+            ["magic-string", "npm:0.30.21"],\
+            ["pathe", "npm:2.0.3"],\
+            ["picomatch", "npm:4.0.3"],\
+            ["std-env", "npm:3.10.0"],\
+            ["tinybench", "npm:2.9.0"],\
+            ["tinyexec", "npm:0.3.2"],\
+            ["tinyglobby", "npm:0.2.15"],\
+            ["tinyrainbow", "npm:3.0.3"],\
+            ["vite", "virtual:8c796e273f4216c6a3dd649619340604d17b55646bb1edf91fe466d3a3c818590d9dbdf95c60ccb1758a288af39e69de1dd7e9b1b6ca8284ca9a320efff34453#npm:7.2.2"],\
+            ["why-is-node-running", "npm:2.3.0"]\
+          ],\
+          "packagePeers": [\
+            "@edge-runtime/vm",\
+            "@types/debug",\
+            "@types/edge-runtime__vm",\
+            "@types/happy-dom",\
+            "@types/jsdom",\
+            "@types/node",\
+            "@types/vitest__browser-playwright",\
+            "@types/vitest__browser-preview",\
+            "@types/vitest__browser-webdriverio",\
+            "@types/vitest__ui",\
+            "@vitest/browser-playwright",\
+            "@vitest/browser-preview",\
+            "@vitest/browser-webdriverio",\
+            "@vitest/ui",\
+            "happy-dom",\
+            "jsdom"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["w3c-xmlserializer", [\
+        ["npm:5.0.0", {\
+          "packageLocation": "./.yarn/cache/w3c-xmlserializer-npm-5.0.0-589edd7bff-593acc1fda.zip/node_modules/w3c-xmlserializer/",\
+          "packageDependencies": [\
+            ["w3c-xmlserializer", "npm:5.0.0"],\
+            ["xml-name-validator", "npm:5.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["webidl-conversions", [\
+        ["npm:8.0.0", {\
+          "packageLocation": "./.yarn/cache/webidl-conversions-npm-8.0.0-29c7b11d7f-bcae2572af.zip/node_modules/webidl-conversions/",\
+          "packageDependencies": [\
+            ["webidl-conversions", "npm:8.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["whatwg-encoding", [\
+        ["npm:3.1.1", {\
+          "packageLocation": "./.yarn/cache/whatwg-encoding-npm-3.1.1-7dfe21cf7d-f75a614224.zip/node_modules/whatwg-encoding/",\
+          "packageDependencies": [\
+            ["whatwg-encoding", "npm:3.1.1"],\
+            ["iconv-lite", "npm:0.6.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["whatwg-mimetype", [\
+        ["npm:3.0.0", {\
+          "packageLocation": "./.yarn/cache/whatwg-mimetype-npm-3.0.0-5b617710c1-ce08bbb36b.zip/node_modules/whatwg-mimetype/",\
+          "packageDependencies": [\
+            ["whatwg-mimetype", "npm:3.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:4.0.0", {\
+          "packageLocation": "./.yarn/cache/whatwg-mimetype-npm-4.0.0-ebb293a688-f97edd4b4e.zip/node_modules/whatwg-mimetype/",\
+          "packageDependencies": [\
+            ["whatwg-mimetype", "npm:4.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["whatwg-url", [\
+        ["npm:15.1.0", {\
+          "packageLocation": "./.yarn/cache/whatwg-url-npm-15.1.0-0889b0b826-30c7a3f9fc.zip/node_modules/whatwg-url/",\
+          "packageDependencies": [\
+            ["whatwg-url", "npm:15.1.0"],\
+            ["tr46", "npm:6.0.0"],\
+            ["webidl-conversions", "npm:8.0.0"]\
+          ],\
+          "linkType": "HARD"\
         }]\
       ]],\
       ["which", [\
@@ -4305,6 +5372,17 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["which", "npm:6.0.0"],\
             ["isexe", "npm:3.1.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["why-is-node-running", [\
+        ["npm:2.3.0", {\
+          "packageLocation": "./.yarn/cache/why-is-node-running-npm-2.3.0-011cf61a18-58ebbf406e.zip/node_modules/why-is-node-running/",\
+          "packageDependencies": [\
+            ["why-is-node-running", "npm:2.3.0"],\
+            ["siginfo", "npm:2.0.0"],\
+            ["stackback", "npm:0.0.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -4336,6 +5414,50 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["ansi-styles", "npm:6.2.3"],\
             ["string-width", "npm:5.1.2"],\
             ["strip-ansi", "npm:7.1.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["ws", [\
+        ["npm:8.18.3", {\
+          "packageLocation": "./.yarn/cache/ws-npm-8.18.3-665d39209d-d64ef16312.zip/node_modules/ws/",\
+          "packageDependencies": [\
+            ["ws", "npm:8.18.3"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:9b192c7344a6078893949e6f93b4dd87538ee56059630c4cb6f811583be80853decd1ebd48eb22b807f835a0194615c7298c6636d6a7ec19f1bb6bc93f664656#npm:8.18.3", {\
+          "packageLocation": "./.yarn/__virtual__/ws-virtual-f412f4a874/0/cache/ws-npm-8.18.3-665d39209d-d64ef16312.zip/node_modules/ws/",\
+          "packageDependencies": [\
+            ["ws", "virtual:9b192c7344a6078893949e6f93b4dd87538ee56059630c4cb6f811583be80853decd1ebd48eb22b807f835a0194615c7298c6636d6a7ec19f1bb6bc93f664656#npm:8.18.3"],\
+            ["@types/bufferutil", null],\
+            ["@types/utf-8-validate", null],\
+            ["bufferutil", null],\
+            ["utf-8-validate", null]\
+          ],\
+          "packagePeers": [\
+            "@types/bufferutil",\
+            "@types/utf-8-validate",\
+            "bufferutil",\
+            "utf-8-validate"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["xml-name-validator", [\
+        ["npm:5.0.0", {\
+          "packageLocation": "./.yarn/cache/xml-name-validator-npm-5.0.0-0e0ec66944-86effcc702.zip/node_modules/xml-name-validator/",\
+          "packageDependencies": [\
+            ["xml-name-validator", "npm:5.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["xmlchars", [\
+        ["npm:2.2.0", {\
+          "packageLocation": "./.yarn/cache/xmlchars-npm-2.2.0-8b78f0f5e4-8c70ac9407.zip/node_modules/xmlchars/",\
+          "packageDependencies": [\
+            ["xmlchars", "npm:2.2.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -13987,7 +15109,7 @@ function arg(
 		}
 
 		if (wholeArg.length > 1 && wholeArg[0] === '-') {
-			/* eslint-disable operator-linebreak */
+			 
 			const separatedArguments =
 				wholeArg[1] === '-' || wholeArg.length === 2
 					? [wholeArg]
@@ -13995,7 +15117,7 @@ function arg(
 							.slice(1)
 							.split('')
 							.map((a) => `-${a}`);
-			/* eslint-enable operator-linebreak */
+			 
 
 			for (let j = 0; j < separatedArguments.length; j++) {
 				const arg = separatedArguments[j];
@@ -14038,7 +15160,7 @@ function arg(
 							!(
 								argv[i + 1].match(/^-?\d*(\.(?=\d))?\d*$/) &&
 								(type === Number ||
-									// eslint-disable-next-line no-undef
+									 
 									(typeof BigInt !== 'undefined' && type === BigInt))
 							))
 					) {
