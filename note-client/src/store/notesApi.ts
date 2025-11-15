@@ -35,7 +35,14 @@ export const notesApi = createApi({
       }),
       invalidatesTags: ['Note'],
     }),
+    deleteNote: builder.mutation<void, number>({
+      query: (id) => ({
+        url: `/${id}`,
+        method: 'DELETE',
+      }),
+      invalidatesTags: ['Note'],
+    }),
   }),
 });
 
-export const { useGetNotesQuery, useCreateNoteMutation } = notesApi;
+export const { useGetNotesQuery, useCreateNoteMutation, useDeleteNoteMutation } = notesApi;

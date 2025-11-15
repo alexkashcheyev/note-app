@@ -1,4 +1,5 @@
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { Provider } from 'react-redux';
 import { BrowserRouter } from 'react-router-dom';
 import { configureStore } from '@reduxjs/toolkit';
@@ -11,8 +12,13 @@ const mockNotes = [
   { id: 2, title: 'Test Note 2', content: 'Content 2', created_at: '2024-01-02', updated_at: '2024-01-02' },
 ];
 
-const { useGetNotesQuery } = vi.hoisted(() => ({
+const mockDeleteNote = vi.fn(() => ({
+  unwrap: vi.fn().mockResolvedValue(undefined)
+}));
+
+const { useGetNotesQuery, useDeleteNoteMutation } = vi.hoisted(() => ({
   useGetNotesQuery: vi.fn(() => ({ data: mockNotes as typeof mockNotes | undefined, isLoading: false, error: null as null | { message: string } })),
+  useDeleteNoteMutation: vi.fn(() => [mockDeleteNote]),
 }));
 
 vi.mock('../../store/notesApi', () => ({
@@ -23,6 +29,7 @@ vi.mock('../../store/notesApi', () => ({
     endpoints: {},
   },
   useGetNotesQuery,
+  useDeleteNoteMutation,
 }));
 
 const mockNavigate = vi.fn();
@@ -57,6 +64,7 @@ const renderWithProviders = (component: React.ReactElement, authState?: { user: 
 describe('Home', () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    useGetNotesQuery.mockReturnValue({ data: mockNotes, isLoading: false, error: null });
   });
 
   it('shows welcome message for unauthenticated users', () => {
@@ -84,10 +92,11 @@ describe('Home', () => {
     expect(screen.getByText("You haven't created any notes yet. Start by creating your first note!")).toBeInTheDocument();
   });
 
-  it('navigates to create note page when Add Note is clicked', () => {
+  it('navigates to create note page when Add Note is clicked', async () => {
+    const user = userEvent.setup();
     renderWithProviders(<Home />);
     
-    fireEvent.click(screen.getByRole('button', { name: 'Add Note' }));
+    await user.click(screen.getByRole('button', { name: 'Add Note' }));
     
     expect(mockNavigate).toHaveBeenCalledWith('/notes/create');
   });
@@ -106,5 +115,41 @@ describe('Home', () => {
     renderWithProviders(<Home />);
     
     expect(screen.getByText('Error loading notes')).toBeInTheDocument();
+  });
+
+  it('opens delete modal when delete button is clicked', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<Home />);
+    
+    await user.click(screen.getAllByRole('button', { name: 'Delete' })[0]);
+    
+    expect(screen.getByText('Delete Note')).toBeInTheDocument();
+    expect(screen.getByText('Are you sure you want to delete this note? This action cannot be undone.')).toBeInTheDocument();
+  });
+
+  it('closes delete modal when cancel is clicked', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<Home />);
+    
+    await user.click(screen.getAllByRole('button', { name: 'Delete' })[0]);
+    await user.click(screen.getByRole('button', { name: 'Cancel' }));
+    
+    expect(screen.queryByText('Delete Note')).not.toBeInTheDocument();
+  });
+
+  it('deletes note when confirmed', async () => {
+    const user = userEvent.setup();
+    renderWithProviders(<Home />);
+    
+    await user.click(screen.getAllByRole('button', { name: 'Delete' })[0]);
+    
+    const deleteButtons = screen.getAllByRole('button', { name: 'Delete' });
+    const modalDeleteButton = deleteButtons.find(button => 
+      button.closest('[class*="modal"]')
+    ) || deleteButtons[deleteButtons.length - 1];
+    
+    await user.click(modalDeleteButton);
+    
+    expect(mockDeleteNote).toHaveBeenCalledWith(1);
   });
 });

@@ -1,5 +1,6 @@
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen } from '@testing-library/react';
 import { waitFor } from '@testing-library/dom';
+import userEvent from '@testing-library/user-event';
 import { Provider } from 'react-redux';
 import { BrowserRouter } from 'react-router-dom';
 import { configureStore } from '@reduxjs/toolkit';
@@ -61,11 +62,12 @@ describe('CreateNotePage', () => {
   });
 
   it('submits form with title and content', async () => {
+    const user = userEvent.setup();
     renderWithProviders(<CreateNotePage />);
     
-    fireEvent.change(screen.getByPlaceholderText('Title'), { target: { value: 'Test Note' } });
-    fireEvent.change(screen.getByPlaceholderText('Content'), { target: { value: 'Test content' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Create Note' }));
+    await user.type(screen.getByPlaceholderText('Title'), 'Test Note');
+    await user.type(screen.getByPlaceholderText('Content'), 'Test content');
+    await user.click(screen.getByRole('button', { name: 'Create Note' }));
 
     await waitFor(() => {
       expect(mockCreateNote).toHaveBeenCalledWith({
