@@ -3,6 +3,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useLoginMutation } from '../store/authApi';
 import { useAppDispatch } from '../store/hooks';
 import { setCredentials } from '../store/authSlice';
+import Form from './Form';
+import styles from './Form.module.scss';
 
 interface ApiError {
   message?: string;
@@ -28,10 +30,11 @@ export default function LoginPage() {
 
   return (
     <div>
-      <h1>Login</h1>
-      <form onSubmit={handleSubmit}>
-        <div>
+      <h1 className={styles.pageTitle}>Login</h1>
+      <Form onSubmit={handleSubmit}>
+        <div className={styles.field}>
           <input
+            className={styles.input}
             type="email"
             placeholder="Email"
             value={email}
@@ -39,8 +42,9 @@ export default function LoginPage() {
             required
           />
         </div>
-        <div>
+        <div className={styles.field}>
           <input
+            className={styles.input}
             type="password"
             placeholder="Password"
             value={password}
@@ -48,18 +52,18 @@ export default function LoginPage() {
             required
           />
         </div>
-        <button type="submit" disabled={isLoading}>
+        <button className={styles.button} type="submit" disabled={isLoading}>
           {isLoading ? 'Logging in...' : 'Login'}
         </button>
         {error && (
-          <div>
+          <div className={styles.error}>
             {('data' in error && (error.data as ApiError)?.message) || 'Login failed'}
           </div>
         )}
-      </form>
-      <p>
-        Don't have an account? <Link to="/auth/register">Register</Link>
-      </p>
+        <p style={{ textAlign: 'center', marginTop: '1rem' }}>
+          Don't have an account? <Link to="/auth/register">Register</Link>
+        </p>
+      </Form>
     </div>
   );
 }

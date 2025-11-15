@@ -43,6 +43,8 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
             ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
             ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
+            ["sass", "npm:1.94.0"],\
+            ["sass-embedded", "npm:1.93.3"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
             ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"]\
@@ -87,7 +89,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/types", "npm:7.28.5"],\
             ["@jridgewell/remapping", "npm:2.3.5"],\
             ["convert-source-map", "npm:2.0.0"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["gensync", "npm:1.0.0-beta.2"],\
             ["json5", "npm:2.2.3"],\
             ["semver", "npm:6.3.1"]\
@@ -294,7 +296,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/parser", "npm:7.28.5"],\
             ["@babel/template", "npm:7.27.2"],\
             ["@babel/types", "npm:7.28.5"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"]\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -306,6 +308,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@babel/types", "npm:7.28.5"],\
             ["@babel/helper-string-parser", "npm:7.27.1"],\
             ["@babel/helper-validator-identifier", "npm:7.28.5"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@bufbuild/protobuf", [\
+        ["npm:2.10.1", {\
+          "packageLocation": "./.yarn/cache/@bufbuild-protobuf-npm-2.10.1-4c1214aa6c-e6f665787d.zip/node_modules/@bufbuild/protobuf/",\
+          "packageDependencies": [\
+            ["@bufbuild/protobuf", "npm:2.10.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -582,7 +593,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["@eslint/config-array", "npm:0.21.1"],\
             ["@eslint/object-schema", "npm:2.1.7"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["minimatch", "npm:3.1.2"]\
           ],\
           "linkType": "HARD"\
@@ -614,7 +625,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["@eslint/eslintrc", "npm:3.3.1"],\
             ["ajv", "npm:6.12.6"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["espree", "npm:10.4.0"],\
             ["globals", "npm:14.0.0"],\
             ["ignore", "npm:5.3.2"],\
@@ -848,6 +859,150 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["@npmcli/fs", "npm:4.0.0"],\
             ["semver", "npm:7.7.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-npm-2.5.1-018e8f2cc2/node_modules/@parcel/watcher/",\
+          "packageDependencies": [\
+            ["@parcel/watcher", "npm:2.5.1"],\
+            ["@parcel/watcher-android-arm64", "npm:2.5.1"],\
+            ["@parcel/watcher-darwin-arm64", "npm:2.5.1"],\
+            ["@parcel/watcher-darwin-x64", "npm:2.5.1"],\
+            ["@parcel/watcher-freebsd-x64", "npm:2.5.1"],\
+            ["@parcel/watcher-linux-arm-glibc", "npm:2.5.1"],\
+            ["@parcel/watcher-linux-arm-musl", "npm:2.5.1"],\
+            ["@parcel/watcher-linux-arm64-glibc", "npm:2.5.1"],\
+            ["@parcel/watcher-linux-arm64-musl", "npm:2.5.1"],\
+            ["@parcel/watcher-linux-x64-glibc", "npm:2.5.1"],\
+            ["@parcel/watcher-linux-x64-musl", "npm:2.5.1"],\
+            ["@parcel/watcher-win32-arm64", "npm:2.5.1"],\
+            ["@parcel/watcher-win32-ia32", "npm:2.5.1"],\
+            ["@parcel/watcher-win32-x64", "npm:2.5.1"],\
+            ["detect-libc", "npm:1.0.3"],\
+            ["is-glob", "npm:4.0.3"],\
+            ["micromatch", "npm:4.0.8"],\
+            ["node-addon-api", "npm:7.1.1"],\
+            ["node-gyp", "npm:12.1.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-android-arm64", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-android-arm64-npm-2.5.1-5eeecb6e21/node_modules/@parcel/watcher-android-arm64/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-android-arm64", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-darwin-arm64", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-darwin-arm64-npm-2.5.1-12be747bca/node_modules/@parcel/watcher-darwin-arm64/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-darwin-arm64", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-darwin-x64", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-darwin-x64-npm-2.5.1-7a8bd09237/node_modules/@parcel/watcher-darwin-x64/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-darwin-x64", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-freebsd-x64", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-freebsd-x64-npm-2.5.1-8d68995fbd/node_modules/@parcel/watcher-freebsd-x64/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-freebsd-x64", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-linux-arm-glibc", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm-glibc-npm-2.5.1-dbba115920/node_modules/@parcel/watcher-linux-arm-glibc/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-linux-arm-glibc", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-linux-arm-musl", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm-musl-npm-2.5.1-4c02382019/node_modules/@parcel/watcher-linux-arm-musl/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-linux-arm-musl", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-linux-arm64-glibc", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm64-glibc-npm-2.5.1-fcde7c8778/node_modules/@parcel/watcher-linux-arm64-glibc/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-linux-arm64-glibc", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-linux-arm64-musl", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-arm64-musl-npm-2.5.1-130ca76a6e/node_modules/@parcel/watcher-linux-arm64-musl/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-linux-arm64-musl", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-linux-x64-glibc", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-x64-glibc-npm-2.5.1-92a895ebe3/node_modules/@parcel/watcher-linux-x64-glibc/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-linux-x64-glibc", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-linux-x64-musl", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-linux-x64-musl-npm-2.5.1-1f030ca64b/node_modules/@parcel/watcher-linux-x64-musl/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-linux-x64-musl", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-win32-arm64", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-win32-arm64-npm-2.5.1-2dfe3131ac/node_modules/@parcel/watcher-win32-arm64/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-win32-arm64", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-win32-ia32", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-win32-ia32-npm-2.5.1-e70c7b871b/node_modules/@parcel/watcher-win32-ia32/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-win32-ia32", "npm:2.5.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@parcel/watcher-win32-x64", [\
+        ["npm:2.5.1", {\
+          "packageLocation": "./.yarn/unplugged/@parcel-watcher-win32-x64-npm-2.5.1-6e3012ad80/node_modules/@parcel/watcher-win32-x64/",\
+          "packageDependencies": [\
+            ["@parcel/watcher-win32-x64", "npm:2.5.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1310,7 +1465,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@typescript-eslint/types", "npm:8.46.4"],\
             ["@typescript-eslint/typescript-estree", "virtual:98b8e9e5e0dc888c32d69582e3fda03ae1f83483d85768bbbf2ff50189442ad1dd203979987677b39c230dba549be3906d79b47774ce7f6b14b702ba59a5b23c#npm:8.46.4"],\
             ["@typescript-eslint/visitor-keys", "npm:8.46.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.39.1"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
           ],\
@@ -1338,7 +1493,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/typescript", null],\
             ["@typescript-eslint/tsconfig-utils", "virtual:6c801e6ff1b6025b18899f939152b2a8626ff1c1bd0925765cbe93618a888155b500c72503dce2aa49109e256cc7e4730cfc558c4ca1523ca597e33731474146#npm:8.46.4"],\
             ["@typescript-eslint/types", "npm:8.46.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
           ],\
           "packagePeers": [\
@@ -1398,7 +1553,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@typescript-eslint/types", "npm:8.46.4"],\
             ["@typescript-eslint/typescript-estree", "virtual:98b8e9e5e0dc888c32d69582e3fda03ae1f83483d85768bbbf2ff50189442ad1dd203979987677b39c230dba549be3906d79b47774ce7f6b14b702ba59a5b23c#npm:8.46.4"],\
             ["@typescript-eslint/utils", "virtual:98b8e9e5e0dc888c32d69582e3fda03ae1f83483d85768bbbf2ff50189442ad1dd203979987677b39c230dba549be3906d79b47774ce7f6b14b702ba59a5b23c#npm:8.46.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.39.1"],\
             ["ts-api-utils", "virtual:5149c2c401294797a293216637749e2b7033d9273a2e0706151ca4e0e9303c24d97ca072a8e4f1c1e66a427660fc8374a913cbba92fdcfb94727f08e8000cc6c#npm:2.1.0"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
@@ -1438,7 +1593,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@typescript-eslint/tsconfig-utils", "virtual:6c801e6ff1b6025b18899f939152b2a8626ff1c1bd0925765cbe93618a888155b500c72503dce2aa49109e256cc7e4730cfc558c4ca1523ca597e33731474146#npm:8.46.4"],\
             ["@typescript-eslint/types", "npm:8.46.4"],\
             ["@typescript-eslint/visitor-keys", "npm:8.46.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["fast-glob", "npm:3.3.3"],\
             ["is-glob", "npm:4.0.3"],\
             ["minimatch", "npm:9.0.5"],\
@@ -1687,6 +1842,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["buffer-builder", [\
+        ["npm:0.2.0", {\
+          "packageLocation": "./.yarn/cache/buffer-builder-npm-0.2.0-14ffbed838-4d8215a03d.zip/node_modules/buffer-builder/",\
+          "packageDependencies": [\
+            ["buffer-builder", "npm:0.2.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["cacache", [\
         ["npm:20.0.1", {\
           "packageLocation": "./.yarn/cache/cacache-npm-20.0.1-9350b3f826-33d1514f5c.zip/node_modules/cacache/",\
@@ -1736,6 +1900,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["chokidar", [\
+        ["npm:4.0.3", {\
+          "packageLocation": "./.yarn/cache/chokidar-npm-4.0.3-962354fbb4-a8765e452b.zip/node_modules/chokidar/",\
+          "packageDependencies": [\
+            ["chokidar", "npm:4.0.3"],\
+            ["readdirp", "npm:4.1.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["chownr", [\
         ["npm:3.0.0", {\
           "packageLocation": "./.yarn/cache/chownr-npm-3.0.0-5275e85d25-fd73a4bab4.zip/node_modules/chownr/",\
@@ -1760,6 +1934,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/color-name-npm-1.1.4-025792b0ea-b044585952.zip/node_modules/color-name/",\
           "packageDependencies": [\
             ["color-name", "npm:1.1.4"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["colorjs.io", [\
+        ["npm:0.5.2", {\
+          "packageLocation": "./.yarn/cache/colorjs.io-npm-0.5.2-4966f6c0a3-f4ad8a0ead.zip/node_modules/colorjs.io/",\
+          "packageDependencies": [\
+            ["colorjs.io", "npm:0.5.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1820,10 +2003,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],\
           "linkType": "SOFT"\
         }],\
-        ["virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3", {\
-          "packageLocation": "./.yarn/__virtual__/debug-virtual-1d2c3fd483/0/cache/debug-npm-4.4.3-0105c6123a-4805abd570.zip/node_modules/debug/",\
+        ["virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3", {\
+          "packageLocation": "./.yarn/__virtual__/debug-virtual-5da9fc757d/0/cache/debug-npm-4.4.3-0105c6123a-4805abd570.zip/node_modules/debug/",\
           "packageDependencies": [\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["@types/supports-color", null],\
             ["ms", "npm:2.1.3"],\
             ["supports-color", null]\
@@ -1840,6 +2023,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/deep-is-npm-0.1.4-88938b5a67-edb65dd0d7.zip/node_modules/deep-is/",\
           "packageDependencies": [\
             ["deep-is", "npm:0.1.4"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["detect-libc", [\
+        ["npm:1.0.3", {\
+          "packageLocation": "./.yarn/cache/detect-libc-npm-1.0.3-c30ac344d4-daaaed925f.zip/node_modules/detect-libc/",\
+          "packageDependencies": [\
+            ["detect-libc", "npm:1.0.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1987,7 +2179,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["ajv", "npm:6.12.6"],\
             ["chalk", "npm:4.1.2"],\
             ["cross-spawn", "npm:7.0.6"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["escape-string-regexp", "npm:4.0.0"],\
             ["eslint-scope", "npm:8.4.0"],\
             ["eslint-visitor-keys", "npm:4.2.1"],\
@@ -2424,7 +2616,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["http-proxy-agent", "npm:7.0.2"],\
             ["agent-base", "npm:7.1.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"]\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2435,7 +2627,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["https-proxy-agent", "npm:7.0.6"],\
             ["agent-base", "npm:7.1.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"]\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2471,6 +2663,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/immer-npm-10.2.0-e485dbc924-1c6e389ba6.zip/node_modules/immer/",\
           "packageDependencies": [\
             ["immer", "npm:10.2.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["immutable", [\
+        ["npm:5.1.4", {\
+          "packageLocation": "./.yarn/cache/immutable-npm-5.1.4-cddca3d05c-2bddb02594.zip/node_modules/immutable/",\
+          "packageDependencies": [\
+            ["immutable", "npm:5.1.4"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2870,6 +3071,16 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["node-addon-api", [\
+        ["npm:7.1.1", {\
+          "packageLocation": "./.yarn/unplugged/node-addon-api-npm-7.1.1-bfb302df19/node_modules/node-addon-api/",\
+          "packageDependencies": [\
+            ["node-addon-api", "npm:7.1.1"],\
+            ["node-gyp", "npm:12.1.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["node-gyp", [\
         ["npm:12.1.0", {\
           "packageLocation": "./.yarn/unplugged/node-gyp-npm-12.1.0-0690767ce9/node_modules/node-gyp/",\
@@ -2928,6 +3139,8 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
             ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
             ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
+            ["sass", "npm:1.94.0"],\
+            ["sass-embedded", "npm:1.93.3"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
             ["vite", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.2.2"]\
@@ -3242,6 +3455,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["readdirp", [\
+        ["npm:4.1.2", {\
+          "packageLocation": "./.yarn/cache/readdirp-npm-4.1.2-3440472afe-3242ee1254.zip/node_modules/readdirp/",\
+          "packageDependencies": [\
+            ["readdirp", "npm:4.1.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["redux", [\
         ["npm:5.0.1", {\
           "packageLocation": "./.yarn/cache/redux-npm-5.0.1-f8e6b1cb23-e74affa900.zip/node_modules/redux/",\
@@ -3352,11 +3574,244 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["rxjs", [\
+        ["npm:7.8.2", {\
+          "packageLocation": "./.yarn/cache/rxjs-npm-7.8.2-80ecda9013-2f233d7c83.zip/node_modules/rxjs/",\
+          "packageDependencies": [\
+            ["rxjs", "npm:7.8.2"],\
+            ["tslib", "npm:2.8.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["safer-buffer", [\
         ["npm:2.1.2", {\
           "packageLocation": "./.yarn/cache/safer-buffer-npm-2.1.2-8d5c0b705e-cab8f25ae6.zip/node_modules/safer-buffer/",\
           "packageDependencies": [\
             ["safer-buffer", "npm:2.1.2"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/cache/sass-npm-1.93.3-d427b7862b-f0e8b133db.zip/node_modules/sass/",\
+          "packageDependencies": [\
+            ["sass", "npm:1.93.3"],\
+            ["@parcel/watcher", "npm:2.5.1"],\
+            ["chokidar", "npm:4.0.3"],\
+            ["immutable", "npm:5.1.4"],\
+            ["source-map-js", "npm:1.2.1"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:1.94.0", {\
+          "packageLocation": "./.yarn/cache/sass-npm-1.94.0-a5a155fbab-f65365854b.zip/node_modules/sass/",\
+          "packageDependencies": [\
+            ["sass", "npm:1.94.0"],\
+            ["@parcel/watcher", "npm:2.5.1"],\
+            ["chokidar", "npm:4.0.3"],\
+            ["immutable", "npm:5.1.4"],\
+            ["source-map-js", "npm:1.2.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/cache/sass-embedded-npm-1.93.3-f3dac24a0d-24dda13c6c.zip/node_modules/sass-embedded/",\
+          "packageDependencies": [\
+            ["sass-embedded", "npm:1.93.3"],\
+            ["@bufbuild/protobuf", "npm:2.10.1"],\
+            ["buffer-builder", "npm:0.2.0"],\
+            ["colorjs.io", "npm:0.5.2"],\
+            ["immutable", "npm:5.1.4"],\
+            ["rxjs", "npm:7.8.2"],\
+            ["sass-embedded-all-unknown", "npm:1.93.3"],\
+            ["sass-embedded-android-arm", "npm:1.93.3"],\
+            ["sass-embedded-android-arm64", "npm:1.93.3"],\
+            ["sass-embedded-android-riscv64", "npm:1.93.3"],\
+            ["sass-embedded-android-x64", "npm:1.93.3"],\
+            ["sass-embedded-darwin-arm64", "npm:1.93.3"],\
+            ["sass-embedded-darwin-x64", "npm:1.93.3"],\
+            ["sass-embedded-linux-arm", "npm:1.93.3"],\
+            ["sass-embedded-linux-arm64", "npm:1.93.3"],\
+            ["sass-embedded-linux-musl-arm", "npm:1.93.3"],\
+            ["sass-embedded-linux-musl-arm64", "npm:1.93.3"],\
+            ["sass-embedded-linux-musl-riscv64", "npm:1.93.3"],\
+            ["sass-embedded-linux-musl-x64", "npm:1.93.3"],\
+            ["sass-embedded-linux-riscv64", "npm:1.93.3"],\
+            ["sass-embedded-linux-x64", "npm:1.93.3"],\
+            ["sass-embedded-unknown-all", "npm:1.93.3"],\
+            ["sass-embedded-win32-arm64", "npm:1.93.3"],\
+            ["sass-embedded-win32-x64", "npm:1.93.3"],\
+            ["supports-color", "npm:8.1.1"],\
+            ["sync-child-process", "npm:1.0.2"],\
+            ["varint", "npm:6.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-all-unknown", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-all-unknown-npm-1.93.3-490b83f0b0/node_modules/sass-embedded-all-unknown/",\
+          "packageDependencies": [\
+            ["sass-embedded-all-unknown", "npm:1.93.3"],\
+            ["sass", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-android-arm", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-android-arm-npm-1.93.3-1324c06bbb/node_modules/sass-embedded-android-arm/",\
+          "packageDependencies": [\
+            ["sass-embedded-android-arm", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-android-arm64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-android-arm64-npm-1.93.3-36403f2878/node_modules/sass-embedded-android-arm64/",\
+          "packageDependencies": [\
+            ["sass-embedded-android-arm64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-android-riscv64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-android-riscv64-npm-1.93.3-6c7a869426/node_modules/sass-embedded-android-riscv64/",\
+          "packageDependencies": [\
+            ["sass-embedded-android-riscv64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-android-x64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-android-x64-npm-1.93.3-42253f4c09/node_modules/sass-embedded-android-x64/",\
+          "packageDependencies": [\
+            ["sass-embedded-android-x64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-darwin-arm64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-darwin-arm64-npm-1.93.3-6ece2408f2/node_modules/sass-embedded-darwin-arm64/",\
+          "packageDependencies": [\
+            ["sass-embedded-darwin-arm64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-darwin-x64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-darwin-x64-npm-1.93.3-249357f47a/node_modules/sass-embedded-darwin-x64/",\
+          "packageDependencies": [\
+            ["sass-embedded-darwin-x64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-arm", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-arm-npm-1.93.3-db5470dad4/node_modules/sass-embedded-linux-arm/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-arm", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-arm64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-arm64-npm-1.93.3-4bb512cc5b/node_modules/sass-embedded-linux-arm64/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-arm64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-musl-arm", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-musl-arm-npm-1.93.3-2514a31538/node_modules/sass-embedded-linux-musl-arm/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-musl-arm", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-musl-arm64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-musl-arm64-npm-1.93.3-633fef59c9/node_modules/sass-embedded-linux-musl-arm64/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-musl-arm64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-musl-riscv64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-musl-riscv64-npm-1.93.3-326b9429d7/node_modules/sass-embedded-linux-musl-riscv64/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-musl-riscv64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-musl-x64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-musl-x64-npm-1.93.3-f0ef6b6e02/node_modules/sass-embedded-linux-musl-x64/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-musl-x64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-riscv64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-riscv64-npm-1.93.3-8a6e05ea17/node_modules/sass-embedded-linux-riscv64/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-riscv64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-linux-x64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-linux-x64-npm-1.93.3-bea56ca944/node_modules/sass-embedded-linux-x64/",\
+          "packageDependencies": [\
+            ["sass-embedded-linux-x64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-unknown-all", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-unknown-all-npm-1.93.3-3b829f151f/node_modules/sass-embedded-unknown-all/",\
+          "packageDependencies": [\
+            ["sass-embedded-unknown-all", "npm:1.93.3"],\
+            ["sass", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-win32-arm64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-win32-arm64-npm-1.93.3-1742e41366/node_modules/sass-embedded-win32-arm64/",\
+          "packageDependencies": [\
+            ["sass-embedded-win32-arm64", "npm:1.93.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sass-embedded-win32-x64", [\
+        ["npm:1.93.3", {\
+          "packageLocation": "./.yarn/unplugged/sass-embedded-win32-x64-npm-1.93.3-c8e2cebdaa/node_modules/sass-embedded-win32-x64/",\
+          "packageDependencies": [\
+            ["sass-embedded-win32-x64", "npm:1.93.3"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3449,7 +3904,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["socks-proxy-agent", "npm:8.0.5"],\
             ["agent-base", "npm:7.1.4"],\
-            ["debug", "virtual:2b51d83636a42cdc1434b9a574324a754fe902f0d8f47c84f37fc9dd9e42f0be9d5cd9599ca4ccf8c80b9be5756c7aea000403217e2fd7a585437af81d091cfd#npm:4.4.3"],\
+            ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
             ["socks", "npm:2.8.7"]\
           ],\
           "linkType": "HARD"\
@@ -3531,6 +3986,33 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["has-flag", "npm:4.0.0"]\
           ],\
           "linkType": "HARD"\
+        }],\
+        ["npm:8.1.1", {\
+          "packageLocation": "./.yarn/cache/supports-color-npm-8.1.1-289e937149-c052193a7e.zip/node_modules/supports-color/",\
+          "packageDependencies": [\
+            ["supports-color", "npm:8.1.1"],\
+            ["has-flag", "npm:4.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sync-child-process", [\
+        ["npm:1.0.2", {\
+          "packageLocation": "./.yarn/cache/sync-child-process-npm-1.0.2-67949d5060-03939c0962.zip/node_modules/sync-child-process/",\
+          "packageDependencies": [\
+            ["sync-child-process", "npm:1.0.2"],\
+            ["sync-message-port", "npm:1.1.3"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["sync-message-port", [\
+        ["npm:1.1.3", {\
+          "packageLocation": "./.yarn/cache/sync-message-port-npm-1.1.3-1494f3d135-ad252d3e35.zip/node_modules/sync-message-port/",\
+          "packageDependencies": [\
+            ["sync-message-port", "npm:1.1.3"]\
+          ],\
+          "linkType": "HARD"\
         }]\
       ]],\
       ["tar", [\
@@ -3586,6 +4068,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packagePeers": [\
             "@types/typescript",\
             "typescript"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["tslib", [\
+        ["npm:2.8.1", {\
+          "packageLocation": "./.yarn/cache/tslib-npm-2.8.1-66590b21b8-e4aba30e63.zip/node_modules/tslib/",\
+          "packageDependencies": [\
+            ["tslib", "npm:2.8.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3724,6 +4215,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["varint", [\
+        ["npm:6.0.0", {\
+          "packageLocation": "./.yarn/cache/varint-npm-6.0.0-a638e8f225-7684113c9d.zip/node_modules/varint/",\
+          "packageDependencies": [\
+            ["varint", "npm:6.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["vite", [\
         ["npm:7.2.2", {\
           "packageLocation": "./.yarn/cache/vite-npm-7.2.2-7a1f855c04-cd7ebf15e0.zip/node_modules/vite/",\
@@ -3756,8 +4256,8 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["picomatch", "npm:4.0.3"],\
             ["postcss", "npm:8.5.6"],\
             ["rollup", "npm:4.53.2"],\
-            ["sass", null],\
-            ["sass-embedded", null],\
+            ["sass", "npm:1.94.0"],\
+            ["sass-embedded", "npm:1.93.3"],\
             ["stylus", null],\
             ["sugarss", null],\
             ["terser", null],\

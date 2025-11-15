@@ -3,6 +3,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useRegisterMutation } from '../store/authApi';
 import { useAppDispatch } from '../store/hooks';
 import { setCredentials } from '../store/authSlice';
+import Form from './Form';
+import styles from './Form.module.scss';
 
 interface ApiError {
   message?: string;
@@ -29,10 +31,11 @@ export default function RegisterPage() {
 
   return (
     <div>
-      <h1>Register</h1>
-      <form onSubmit={handleSubmit}>
-        <div>
+      <h1 className={styles.pageTitle}>Register</h1>
+      <Form onSubmit={handleSubmit}>
+        <div className={styles.field}>
           <input
+            className={styles.input}
             type="text"
             placeholder="Name"
             value={name}
@@ -40,8 +43,9 @@ export default function RegisterPage() {
             required
           />
         </div>
-        <div>
+        <div className={styles.field}>
           <input
+            className={styles.input}
             type="email"
             placeholder="Email"
             value={email}
@@ -49,8 +53,9 @@ export default function RegisterPage() {
             required
           />
         </div>
-        <div>
+        <div className={styles.field}>
           <input
+            className={styles.input}
             type="password"
             placeholder="Password"
             value={password}
@@ -58,18 +63,18 @@ export default function RegisterPage() {
             required
           />
         </div>
-        <button type="submit" disabled={isLoading}>
+        <button className={styles.button} type="submit" disabled={isLoading}>
           {isLoading ? 'Registering...' : 'Register'}
         </button>
         {error && (
-          <div>
+          <div className={styles.error}>
             {('data' in error && (error.data as ApiError)?.message) || 'Registration failed'}
           </div>
         )}
-      </form>
-      <p>
-        Already have an account? <Link to="/auth/login">Login</Link>
-      </p>
+        <p style={{ textAlign: 'center', marginTop: '1rem' }}>
+          Already have an account? <Link to="/auth/login">Login</Link>
+        </p>
+      </Form>
     </div>
   );
 }
