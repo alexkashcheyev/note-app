@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\Note;
+use App\Models\User;
 use Illuminate\Database\Seeder;
 
 class NoteSeeder extends Seeder
@@ -10,6 +11,11 @@ class NoteSeeder extends Seeder
     public function run(): void
     {
         if (Note::count() > 0) {
+            return;
+        }
+
+        $testUser = User::where('email', 'test@example.com')->first();
+        if (!$testUser) {
             return;
         }
 
@@ -23,13 +29,13 @@ class NoteSeeder extends Seeder
             ['title' => 'Project Ideas', 'content' => 'Build a mobile app for expense tracking'],
             ['title' => 'Daily Goals', 'content' => 'Read 30 minutes, exercise, call mom'],
             ['title' => 'Movie List', 'content' => 'Watch Inception, The Matrix, Interstellar'],
-            ['title' => 'Learning Notes', 'content' => 'Laravel routing, middleware, and controllers'],
-            ['title' => 'Gift Ideas', 'content' => 'Birthday present for Sarah: art supplies'],
-            ['title' => 'Weekend Plans', 'content' => 'Visit museum, have brunch with friends']
+            ['title' => 'Learning Notes', 'content' => 'Laravel routing, middleware, and controllers']
         ];
 
         foreach ($notes as $note) {
-            Note::create($note);
+            Note::create(array_merge($note, [
+                'user_id' => $testUser->id
+            ]));
         }
     }
 }

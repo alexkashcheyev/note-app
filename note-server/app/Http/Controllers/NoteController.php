@@ -9,7 +9,7 @@ class NoteController extends Controller
 {
     public function index()
     {
-        return Note::all();
+        return auth()->user()->notes()->latest()->get();
     }
 
     public function store(Request $request)
@@ -19,7 +19,7 @@ class NoteController extends Controller
             'content' => 'required|string'
         ]);
 
-        return Note::create($request->only(['title', 'content']));
+        return auth()->user()->notes()->create($request->only(['title', 'content']));
     }
 
     public function show(Note $note)
