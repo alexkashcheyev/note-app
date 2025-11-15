@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAppSelector } from '../store/hooks';
 import { useGetNotesQuery } from '../store/notesApi';
 import styles from './Home.module.scss';
@@ -8,6 +8,7 @@ export default function Home() {
   const { data: notes, isLoading, error } = useGetNotesQuery(undefined, {
     skip: !isAuthenticated,
   });
+  const navigate = useNavigate();
 
   if (isAuthenticated && user) {
     const latestNotes = notes?.slice(0, 10) || [];
@@ -22,7 +23,7 @@ export default function Home() {
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
               <h2>Your Latest Notes</h2>
-              <button className={styles.addButton}>Add Note</button>
+              <button className={styles.addButton} onClick={() => navigate('/notes/create')}>Add Note</button>
             </div>
             {latestNotes.map((note) => (
               <div key={note.id} className={styles.noteCard}>
@@ -36,7 +37,7 @@ export default function Home() {
           <div className={styles.emptyState}>
             <h2>No Notes Yet</h2>
             <p>You haven't created any notes yet. Start by creating your first note!</p>
-            <button className={styles.addButton}>Add Note</button>
+            <button className={styles.addButton} onClick={() => navigate('/notes/create')}>Add Note</button>
           </div>
         )}
       </div>

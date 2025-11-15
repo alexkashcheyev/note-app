@@ -27,7 +27,15 @@ export const notesApi = createApi({
       query: () => '',
       providesTags: ['Note'],
     }),
+    createNote: builder.mutation<Note, { title: string; content: string }>({
+      query: (note) => ({
+        url: '',
+        method: 'POST',
+        body: note,
+      }),
+      invalidatesTags: ['Note'],
+    }),
   }),
 });
 
-export const { useGetNotesQuery } = notesApi;
+export const { useGetNotesQuery, useCreateNoteMutation } = notesApi;

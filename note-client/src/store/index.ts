@@ -1,7 +1,7 @@
 import { configureStore } from '@reduxjs/toolkit';
 import { authApi } from './authApi';
 import { notesApi } from './notesApi';
-import authReducer, { logout } from './authSlice';
+import authReducer from './authSlice';
 
 export const store = configureStore({
   reducer: {
@@ -10,14 +10,7 @@ export const store = configureStore({
     [notesApi.reducerPath]: notesApi.reducer,
   },
   middleware: (getDefaultMiddleware) =>
-    getDefaultMiddleware()
-      .concat(authApi.middleware, notesApi.middleware)
-      .concat((store) => (next) => (action) => {
-        if (logout.match(action)) {
-          store.dispatch(notesApi.util.resetApiState());
-        }
-        return next(action);
-      }),
+    getDefaultMiddleware().concat(authApi.middleware, notesApi.middleware),
 });
 
 export type RootState = ReturnType<typeof store.getState>;
