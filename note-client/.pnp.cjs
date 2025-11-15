@@ -29,6 +29,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./",\
           "packageDependencies": [\
             ["@eslint/js", "npm:9.39.1"],\
+            ["@reduxjs/toolkit", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:2.10.1"],\
             ["@types/node", "npm:24.10.1"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
@@ -40,6 +41,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["globals", "npm:16.5.0"],\
             ["react", "npm:19.2.0"],\
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
+            ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
             ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
@@ -850,6 +852,38 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@reduxjs/toolkit", [\
+        ["npm:2.10.1", {\
+          "packageLocation": "./.yarn/cache/@reduxjs-toolkit-npm-2.10.1-6e196656a2-5fc2795cd6.zip/node_modules/@reduxjs/toolkit/",\
+          "packageDependencies": [\
+            ["@reduxjs/toolkit", "npm:2.10.1"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:2.10.1", {\
+          "packageLocation": "./.yarn/__virtual__/@reduxjs-toolkit-virtual-65eedfd28a/0/cache/@reduxjs-toolkit-npm-2.10.1-6e196656a2-5fc2795cd6.zip/node_modules/@reduxjs/toolkit/",\
+          "packageDependencies": [\
+            ["@reduxjs/toolkit", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:2.10.1"],\
+            ["@standard-schema/spec", "npm:1.0.0"],\
+            ["@standard-schema/utils", "npm:0.3.0"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["@types/react-redux", null],\
+            ["immer", "npm:10.2.0"],\
+            ["react", "npm:19.2.0"],\
+            ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
+            ["redux", "npm:5.0.1"],\
+            ["redux-thunk", "virtual:65eedfd28aba3e5db6410d849cf9f90905f6ea94ea159c8e16357b24b31fb4bb618ef1ae390962d3b2f235f3a0f75662515ebd1871982772f25475e816c6cf04#npm:3.1.0"],\
+            ["reselect", "npm:5.1.1"]\
+          ],\
+          "packagePeers": [\
+            "@types/react-redux",\
+            "@types/react",\
+            "react-redux",\
+            "react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["@rolldown/pluginutils", [\
         ["npm:1.0.0-beta.47", {\
           "packageLocation": "./.yarn/cache/@rolldown-pluginutils-npm-1.0.0-beta.47-a120edadda-d5f40e28d5.zip/node_modules/@rolldown/pluginutils/",\
@@ -1057,6 +1091,24 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["@standard-schema/spec", [\
+        ["npm:1.0.0", {\
+          "packageLocation": "./.yarn/cache/@standard-schema-spec-npm-1.0.0-e86c6647f1-2d7d73a1c9.zip/node_modules/@standard-schema/spec/",\
+          "packageDependencies": [\
+            ["@standard-schema/spec", "npm:1.0.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@standard-schema/utils", [\
+        ["npm:0.3.0", {\
+          "packageLocation": "./.yarn/cache/@standard-schema-utils-npm-0.3.0-37537c524c-7084f875d3.zip/node_modules/@standard-schema/utils/",\
+          "packageDependencies": [\
+            ["@standard-schema/utils", "npm:0.3.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["@types/babel__core", [\
         ["npm:7.20.5", {\
           "packageLocation": "./.yarn/cache/@types-babel__core-npm-7.20.5-4d95f75eab-a3226f7930.zip/node_modules/@types/babel__core/",\
@@ -1188,6 +1240,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/history", "npm:4.7.11"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-router", "npm:5.1.20"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["@types/use-sync-external-store", [\
+        ["npm:0.0.6", {\
+          "packageLocation": "./.yarn/cache/@types-use-sync-external-store-npm-0.0.6-9e5c635381-a95ce33066.zip/node_modules/@types/use-sync-external-store/",\
+          "packageDependencies": [\
+            ["@types/use-sync-external-store", "npm:0.0.6"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -2405,6 +2466,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["immer", [\
+        ["npm:10.2.0", {\
+          "packageLocation": "./.yarn/cache/immer-npm-10.2.0-e485dbc924-1c6e389ba6.zip/node_modules/immer/",\
+          "packageDependencies": [\
+            ["immer", "npm:10.2.0"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["import-fresh", [\
         ["npm:3.3.1", {\
           "packageLocation": "./.yarn/cache/import-fresh-npm-3.3.1-1916794950-a06b19461b.zip/node_modules/import-fresh/",\
@@ -2844,6 +2914,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["note-client", "workspace:."],\
             ["@eslint/js", "npm:9.39.1"],\
+            ["@reduxjs/toolkit", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:2.10.1"],\
             ["@types/node", "npm:24.10.1"],\
             ["@types/react", "npm:19.2.4"],\
             ["@types/react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.3"],\
@@ -2855,6 +2926,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["globals", "npm:16.5.0"],\
             ["react", "npm:19.2.0"],\
             ["react-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:19.2.0"],\
+            ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
             ["react-router-dom", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:7.9.6"],\
             ["typescript", "patch:typescript@npm%3A5.9.3#~builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
             ["typescript-eslint", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:8.46.4"],\
@@ -3078,6 +3150,34 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD"\
         }]\
       ]],\
+      ["react-redux", [\
+        ["npm:9.2.0", {\
+          "packageLocation": "./.yarn/cache/react-redux-npm-9.2.0-d87bb27c82-96dfe29295.zip/node_modules/react-redux/",\
+          "packageDependencies": [\
+            ["react-redux", "npm:9.2.0"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0", {\
+          "packageLocation": "./.yarn/__virtual__/react-redux-virtual-d87be3391a/0/cache/react-redux-npm-9.2.0-d87bb27c82-96dfe29295.zip/node_modules/react-redux/",\
+          "packageDependencies": [\
+            ["react-redux", "virtual:610e896769dccdb1560eba1a84f0c860f10428c809635496afac54c178238ca21b6f61aecc8e98233f0e0e6a2d3319fb33a6e0eb91b7d5eb3ce284cb07dc4ea2#npm:9.2.0"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["@types/redux", null],\
+            ["@types/use-sync-external-store", "npm:0.0.6"],\
+            ["react", "npm:19.2.0"],\
+            ["redux", null],\
+            ["use-sync-external-store", "virtual:d87be3391a737c8dc8824ef9d5ecf3d2687be3263d0c9c516f4988ddddef38bc9cd9724ce6306baffd6b449e837a3e06c46cfaeede469c05d3c4a76347c485f4#npm:1.6.0"]\
+          ],\
+          "packagePeers": [\
+            "@types/react",\
+            "@types/redux",\
+            "react",\
+            "redux"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
       ["react-refresh", [\
         ["npm:0.18.0", {\
           "packageLocation": "./.yarn/cache/react-refresh-npm-0.18.0-5576c3f4a3-c27d236e7b.zip/node_modules/react-refresh/",\
@@ -3138,6 +3238,46 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             "@types/react",\
             "react-dom",\
             "react"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["redux", [\
+        ["npm:5.0.1", {\
+          "packageLocation": "./.yarn/cache/redux-npm-5.0.1-f8e6b1cb23-e74affa900.zip/node_modules/redux/",\
+          "packageDependencies": [\
+            ["redux", "npm:5.0.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["redux-thunk", [\
+        ["npm:3.1.0", {\
+          "packageLocation": "./.yarn/cache/redux-thunk-npm-3.1.0-6a8fdd3211-bea96f8233.zip/node_modules/redux-thunk/",\
+          "packageDependencies": [\
+            ["redux-thunk", "npm:3.1.0"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:65eedfd28aba3e5db6410d849cf9f90905f6ea94ea159c8e16357b24b31fb4bb618ef1ae390962d3b2f235f3a0f75662515ebd1871982772f25475e816c6cf04#npm:3.1.0", {\
+          "packageLocation": "./.yarn/__virtual__/redux-thunk-virtual-c29ae7cffe/0/cache/redux-thunk-npm-3.1.0-6a8fdd3211-bea96f8233.zip/node_modules/redux-thunk/",\
+          "packageDependencies": [\
+            ["redux-thunk", "virtual:65eedfd28aba3e5db6410d849cf9f90905f6ea94ea159c8e16357b24b31fb4bb618ef1ae390962d3b2f235f3a0f75662515ebd1871982772f25475e816c6cf04#npm:3.1.0"],\
+            ["@types/redux", null],\
+            ["redux", "npm:5.0.1"]\
+          ],\
+          "packagePeers": [\
+            "@types/redux",\
+            "redux"\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["reselect", [\
+        ["npm:5.1.1", {\
+          "packageLocation": "./.yarn/cache/reselect-npm-5.1.1-667568f51c-5d32d48be2.zip/node_modules/reselect/",\
+          "packageDependencies": [\
+            ["reselect", "npm:5.1.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -3558,6 +3698,28 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [\
             ["uri-js", "npm:4.4.1"],\
             ["punycode", "npm:2.3.1"]\
+          ],\
+          "linkType": "HARD"\
+        }]\
+      ]],\
+      ["use-sync-external-store", [\
+        ["npm:1.6.0", {\
+          "packageLocation": "./.yarn/cache/use-sync-external-store-npm-1.6.0-2db2af616d-61a62e9107.zip/node_modules/use-sync-external-store/",\
+          "packageDependencies": [\
+            ["use-sync-external-store", "npm:1.6.0"]\
+          ],\
+          "linkType": "SOFT"\
+        }],\
+        ["virtual:d87be3391a737c8dc8824ef9d5ecf3d2687be3263d0c9c516f4988ddddef38bc9cd9724ce6306baffd6b449e837a3e06c46cfaeede469c05d3c4a76347c485f4#npm:1.6.0", {\
+          "packageLocation": "./.yarn/__virtual__/use-sync-external-store-virtual-ecbad73b96/0/cache/use-sync-external-store-npm-1.6.0-2db2af616d-61a62e9107.zip/node_modules/use-sync-external-store/",\
+          "packageDependencies": [\
+            ["use-sync-external-store", "virtual:d87be3391a737c8dc8824ef9d5ecf3d2687be3263d0c9c516f4988ddddef38bc9cd9724ce6306baffd6b449e837a3e06c46cfaeede469c05d3c4a76347c485f4#npm:1.6.0"],\
+            ["@types/react", "npm:19.2.4"],\
+            ["react", "npm:19.2.0"]\
+          ],\
+          "packagePeers": [\
+            "@types/react",\
+            "react"\
           ],\
           "linkType": "HARD"\
         }]\
