@@ -57,7 +57,10 @@ export const authApi = createApi({
         method: 'POST',
       }),
     }),
+    getUser: builder.query<User, void>({
+      query: () => 'user',
+    }),
   }),
 });
 
-export const { useLoginMutation, useRegisterMutation, useLogoutMutation } = authApi;
+export const { useLoginMutation, useRegisterMutation, useLogoutMutation, useGetUserQuery } = authApi;

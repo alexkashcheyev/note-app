@@ -27,6 +27,11 @@ COPY --from=build /app/dist /usr/share/nginx/html
 # Copy nginx config for SPA
 RUN echo 'server { \
     listen 80; \
+    location /api/ { \
+        proxy_pass http://host.docker.internal:8000/api/; \
+        proxy_set_header Host $host; \
+        proxy_set_header X-Real-IP $remote_addr; \
+    } \
     location / { \
         root /usr/share/nginx/html; \
         index index.html; \

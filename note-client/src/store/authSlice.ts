@@ -1,6 +1,30 @@
-import { createSlice } from '@reduxjs/toolkit';
+import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import type { PayloadAction } from '@reduxjs/toolkit';
 import type { User } from './authApi';
+
+export const fetchCurrentUser = createAsyncThunk(
+  'auth/fetchCurrentUser',
+  async (_, { getState, rejectWithValue }) => {
+    const state = getState() as { auth: { token: string | null } };
+    const token = state.auth.token;
+    
+    if (!token) {
+      return rejectWithValue('No token');
+    }
+
+    const response = await fetch('/api/auth/user', {
+      headers: {
+        'Authorization': `Bearer ${token}`,
+      },
+    });
+
+    if (!response.ok) {
+      return rejectWithValue('Failed to fetch user');
+    }
+
+    return response.json();
+  }
+);
 
 interface AuthState {
   user: User | null;
@@ -8,10 +32,12 @@ interface AuthState {
   isAuthenticated: boolean;
 }
 
+const token = localStorage.getItem('token');
+
 const initialState: AuthState = {
   user: null,
-  token: localStorage.getItem('token'),
-  isAuthenticated: false,
+  token,
+  isAuthenticated: !!token,
 };
 
 const authSlice = createSlice({
@@ -30,6 +56,11 @@ const authSlice = createSlice({
       state.isAuthenticated = false;
       localStorage.removeItem('token');
     },
+  },
+  extraReducers: (builder) => {
+    builder.addCase(fetchCurrentUser.fulfilled, (state, action) => {
+      state.user = action.payload;
+    });
   },
 });
 
